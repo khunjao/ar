@@ -1,0 +1,2196 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AR GIFT PARTY 2027 — Merry Christmas & Happy New Year 2027</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Kanit & Inter for crisp Thai & Futuristic Holiday UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Kanit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tone.js for Procedural Festive Sound Effects (No external MP3 required) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <style>
+        /* Color Palette: Christmas & Happy New Year 2027 (Pine Emerald, Velvet Crimson, Champagne Gold & Ice Starlight) */
+        :root {
+            --midnight-pine: #061A16;
+            --royal-emerald: #0E3D31;
+            --velvet-crimson: #9E1B32;
+            --christmas-red: #D62839;
+            --champagne-gold: #F0CB75;
+            --bright-gold: #FFF0B3;
+            --ice-blue: #A8E4FF;
+            --midnight-navy: #071324;
+            --pure-white: #FFFFFF;
+        }
+
+        /* Fixed universal selector (replaces typo "-" from original stylesheet) */
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            user-select: none;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--midnight-navy);
+            color: var(--pure-white);
+            font-family: 'Kanit', 'Inter', sans-serif;
+            overflow: hidden;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        /* Rich Christmas & New Year 2027 Ambient Backdrop */
+        .bg-holiday-2027 {
+            background:
+                radial-gradient(circle at 18% 12%, rgba(180, 32, 56, 0.42) 0%, transparent 45%),
+                radial-gradient(circle at 82% 18%, rgba(14, 92, 68, 0.48) 0%, transparent 48%),
+                radial-gradient(circle at 50% 85%, rgba(240, 203, 117, 0.16) 0%, transparent 50%),
+                radial-gradient(circle at 50% 0%, #102B46 0%, #071720 55%, #040B10 100%);
+        }
+
+        /* Festive Glassmorphism */
+        .glass {
+            background: rgba(8, 22, 24, 0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(240, 203, 117, 0.38);
+            box-shadow: 0 10px 36px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 240, 179, 0.12);
+        }
+        .glass-light {
+            background: rgba(14, 61, 49, 0.42);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(240, 203, 117, 0.28);
+            transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+        }
+        .glass-light:hover {
+            background: rgba(20, 78, 62, 0.56);
+            border-color: rgba(240, 203, 117, 0.65);
+        }
+        .glass-crimson {
+            background: rgba(120, 18, 36, 0.45);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(240, 203, 117, 0.4);
+        }
+
+        /* Shimmering Champagne Gold Gradient Typography */
+        @keyframes goldShimmer {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .gold-text {
+            background: linear-gradient(120deg, #FFF5CC 0%, #F0CB75 30%, #D9A441 55%, #FFF2BF 78%, #C99330 100%);
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: goldShimmer 5s ease-in-out infinite;
+            filter: drop-shadow(0 2px 14px rgba(240, 203, 117, 0.28));
+        }
+        .holiday-2027-badge {
+            background: linear-gradient(135deg, #D62839 0%, #9E1B32 60%, #6D0F21 100%);
+            border: 1px solid rgba(255, 240, 179, 0.7);
+            box-shadow: 0 4px 20px rgba(214, 40, 57, 0.45), 0 0 18px rgba(240, 203, 117, 0.28);
+        }
+
+        /* Festive Buttons */
+        .btn-gold {
+            background: linear-gradient(135deg, #FFF0B3 0%, #F0CB75 50%, #C28F2C 100%);
+            color: #1B1204;
+            font-weight: 700;
+            border: 1px solid #FFF8D6;
+            box-shadow: 0 6px 22px rgba(240, 203, 117, 0.42);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+        .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(240, 203, 117, 0.62); }
+        .btn-gold:active { transform: translateY(1px) scale(0.98); }
+
+        .btn-red {
+            background: linear-gradient(135deg, #E63946 0%, #B51D31 100%);
+            color: white;
+            font-weight: 600;
+            border: 1px solid rgba(255, 240, 179, 0.35);
+            box-shadow: 0 5px 18px rgba(214, 40, 57, 0.45);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+        .btn-red:hover { transform: translateY(-2px); box-shadow: 0 7px 24px rgba(214, 40, 57, 0.65); }
+
+        .btn-emerald {
+            background: linear-gradient(135deg, #1A6B52 0%, #0E3D31 100%);
+            color: white;
+            font-weight: 600;
+            border: 1px solid rgba(240, 203, 117, 0.35);
+            box-shadow: 0 4px 16px rgba(14, 61, 49, 0.45);
+            transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+        }
+        .btn-emerald:hover {
+            transform: translateY(-1px);
+            background: linear-gradient(135deg, #218062 0%, #134E3F 100%);
+            border-color: rgba(240, 203, 117, 0.7);
+        }
+
+        /* Twinkling Christmas Fairy Lights Bar */
+        .fairy-lights {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 22px;
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            pointer-events: none;
+            z-index: 15;
+            overflow: hidden;
+        }
+        .fairy-lights::before {
+            content: '';
+            position: absolute;
+            top: 4px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(240, 203, 117, 0.4), transparent);
+        }
+        .bulb {
+            width: 8px;
+            height: 11px;
+            border-radius: 50% 50% 60% 60%;
+            margin-top: 4px;
+            animation: twinkle 2.2s ease-in-out infinite alternate;
+        }
+        .bulb-red { background: #FF4D5A; box-shadow: 0 0 12px 3px rgba(255, 77, 90, 0.8); animation-delay: 0s; }
+        .bulb-gold { background: #FFE082; box-shadow: 0 0 12px 3px rgba(255, 224, 130, 0.85); animation-delay: 0.6s; }
+        .bulb-green { background: #4ADE80; box-shadow: 0 0 12px 3px rgba(74, 222, 128, 0.75); animation-delay: 1.2s; }
+        .bulb-ice { background: #9DDEFF; box-shadow: 0 0 12px 3px rgba(157, 222, 255, 0.8); animation-delay: 1.7s; }
+
+        @keyframes twinkle {
+            0% { opacity: 0.45; transform: scale(0.9); }
+            100% { opacity: 1; transform: scale(1.12); }
+        }
+
+        /* Animations */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+        .animate-float { animation: floatSlow 3.4s ease-in-out infinite; }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-10px) rotate(-2deg); }
+            40%, 80% { transform: translateX(10px) rotate(2deg); }
+        }
+        .animate-shake { animation: shake 0.5s ease-in-out; }
+
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-spin-slow { animation: spinSlow 24s linear infinite; }
+
+        /* Custom Holiday Scrollbar */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: rgba(6, 26, 22, 0.6); }
+        ::-webkit-scrollbar-thumb { background: rgba(240, 203, 117, 0.5); border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: rgba(240, 203, 117, 0.85); }
+
+        input[type="text"], input[type="number"], textarea, select {
+            user-select: text;
+        }
+        #ar-video, #cal-video {
+            transform: scaleX(-1);
+            object-fit: cover;
+        }
+        #ar-video.no-mirror, #cal-video.no-mirror {
+            transform: scaleX(1);
+        }
+    </style>
+</head>
+<body class="bg-holiday-2027 text-white antialiased">
+
+    <!-- Background Ambient Canvas (Drifting Snowflakes & Golden New Year 2027 Bokeh) -->
+    <canvas id="bg-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+    <!-- Festive Fairy Lights Garland (Shown on menus, hidden during AR camera arena) -->
+    <div id="fairy-lights-bar" class="fairy-lights" aria-hidden="true"></div>
+
+    <!-- Subtle Decorative Watermark Ornaments (Inline SVG) -->
+    <svg class="fixed -bottom-12 -left-12 w-56 h-56 opacity-[0.07] pointer-events-none z-0 animate-spin-slow text-[#F0CB75]" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M50 5 L50 95 M5 50 L95 50 M18 18 L82 82 M82 18 L18 82"/>
+        <path d="M50 16 L43 24 M50 16 L57 24 M50 84 L43 76 M50 84 L57 76 M16 50 L24 43 M16 50 L24 57 M84 50 L76 43 M84 50 L76 57"/>
+        <circle cx="50" cy="50" r="10"/>
+    </svg>
+    <svg class="fixed -top-10 -right-10 w-52 h-52 opacity-[0.08] pointer-events-none z-0 animate-spin-slow text-[#F0CB75]" style="animation-direction: reverse;" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M50 6 L59 38 L92 38 L65 57 L75 90 L50 70 L25 90 L35 57 L8 38 L41 38 Z"/>
+    </svg>
+
+    <!-- Toast / Notification Container -->
+    <div id="toast-container" class="fixed top-6 right-4 z-[9999] flex flex-col gap-2 max-w-sm pointer-events-none"></div>
+
+    <!-- Custom Modal Container (No alert() / confirm()) -->
+    <div id="modal-overlay" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-[9000] hidden items-center justify-center p-4">
+        <div class="glass rounded-2xl max-w-md w-full p-6 border border-[#F0CB75]/55">
+            <h3 id="modal-title" class="text-xl font-bold gold-text mb-2">แจ้งเตือน</h3>
+            <p id="modal-message" class="text-gray-200 text-sm mb-6 leading-relaxed whitespace-pre-line"></p>
+            <div class="flex justify-end gap-3">
+                <button id="modal-cancel" class="px-4 py-2 rounded-xl btn-emerald text-sm font-semibold hidden">ยกเลิก</button>
+                <button id="modal-ok" class="px-5 py-2 rounded-xl btn-gold text-sm font-bold">ตกลง</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SCREEN 01: HOME                            -->
+    <!-- ========================================== -->
+    <section id="screen-home" class="relative z-10 h-screen w-screen flex flex-col justify-between p-4 pt-8 sm:p-6 sm:pt-9 md:p-8 overflow-y-auto">
+        <!-- Top Header -->
+        <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <img id="home-logo-img" src="" alt="Logo" onerror="this.classList.add('hidden')" class="hidden h-12 w-12 sm:h-14 sm:w-14 object-contain rounded-xl bg-white/10 p-1 border border-[#F0CB75]/45">
+                <div>
+                    <div id="home-org-name" class="text-xs sm:text-sm text-[#A8E4FF] font-medium tracking-wide"></div>
+                    <div id="home-event-name" class="text-sm sm:text-base font-semibold text-white">กิจกรรมจับฉลากคริสต์มาส & ปีใหม่ 2027</div>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <button onclick="app.toggleFullscreen()" class="p-2.5 sm:px-3.5 rounded-xl glass-light text-xs sm:text-sm flex items-center gap-1.5" title="เต็มจอ">
+                    <span>⛶</span><span class="hidden sm:inline">เต็มจอ</span>
+                </button>
+                <button onclick="app.showAbout()" class="p-2.5 rounded-xl glass-light text-xs sm:text-sm" title="เกี่ยวกับแอปพลิเคชัน">
+                    ℹ️
+                </button>
+            </div>
+        </div>
+
+        <!-- Center Hero -->
+        <div class="flex flex-col items-center text-center my-auto py-4">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full holiday-2027-badge text-[#FFF5CC] text-xs sm:text-sm font-semibold mb-3 animate-float">
+                <span>🎄</span> Merry Christmas & Happy New Year 2027 <span>🎆</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-tight flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+                <span class="gold-text">AR GIFT PARTY</span>
+                <span class="inline-block px-3.5 py-0.5 rounded-2xl bg-gradient-to-br from-[#E63946] to-[#9E1B32] border border-[#FFF0B3]/70 text-[#FFF5CC] text-3xl sm:text-5xl md:text-6xl shadow-lg shadow-red-900/50">
+                    2027
+                </span>
+            </h1>
+
+            <p class="text-lg sm:text-2xl text-[#FFE8A3] font-medium mt-3 mb-1">
+                หยิบความสุขรับปีใหม่ 2027 ด้วยมือคุณ
+            </p>
+            <p class="text-xs sm:text-sm text-[#A8E4FF]/90 mb-6">
+                ❄️ เทศกาลคริสต์มาส & ส่งท้ายปีเก่า ต้อนรับปีใหม่ 2027 ✨
+            </p>
+
+            <!-- Stats Cards -->
+            <div class="grid grid-cols-3 gap-3 sm:gap-5 max-w-xl w-full mb-7">
+                <div class="glass rounded-2xl p-3 sm:p-4 border-t-2 border-t-[#A8E4FF]/60">
+                    <div class="text-xs sm:text-sm text-[#A8E4FF]">ผู้เข้าร่วมทั้งหมด</div>
+                    <div id="home-stat-total" class="text-2xl sm:text-4xl font-bold text-white mt-1">0</div>
+                </div>
+                <div class="glass rounded-2xl p-3 sm:p-4 border-t-2 border-t-[#F0CB75]/80">
+                    <div class="text-xs sm:text-sm text-[#F0CB75]">จับสำเร็จแล้ว</div>
+                    <div id="home-stat-done" class="text-2xl sm:text-4xl font-bold text-[#F0CB75] mt-1">0</div>
+                </div>
+                <div class="glass rounded-2xl p-3 sm:p-4 border-t-2 border-t-emerald-400/70">
+                    <div class="text-xs sm:text-sm text-emerald-300">ของขวัญคงเหลือ</div>
+                    <div id="home-stat-remain" class="text-2xl sm:text-4xl font-bold text-emerald-300 mt-1">0</div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 max-w-2xl w-full">
+                <button onclick="app.startAR()" class="btn-gold px-8 py-4 rounded-2xl text-lg sm:text-xl flex items-center gap-2.5 w-full sm:w-auto justify-center">
+                    <span>🎁</span> เริ่มจับของขวัญ 2027
+                </button>
+                <button onclick="app.openScreen('calibration')" class="btn-red px-6 py-4 rounded-2xl text-base sm:text-lg flex items-center gap-2 w-full sm:w-auto justify-center">
+                    <span>✋</span> ทดสอบกล้องและมือ
+                </button>
+                <button onclick="app.openScreen('admin')" class="btn-emerald px-6 py-4 rounded-2xl text-base sm:text-lg flex items-center gap-2 w-full sm:w-auto justify-center">
+                    <span>👥</span> จัดการรายชื่อ
+                </button>
+                <button onclick="app.openScreen('results')" class="glass-light px-5 py-3.5 rounded-2xl text-sm sm:text-base flex items-center gap-2">
+                    <span>🏆</span> สรุปผลการจับ
+                </button>
+                <button onclick="app.openScreen('settings')" class="glass-light px-5 py-3.5 rounded-2xl text-sm sm:text-base flex items-center gap-2">
+                    <span>⚙️</span> ตั้งค่า
+                </button>
+            </div>
+        </div>
+
+        <!-- Footer Credit (Updated to Kru Addy) -->
+        <div class="text-center text-xs sm:text-sm text-gray-200/90 mt-2">
+            จัดทำโดย <span class="text-[#F0CB75] font-bold tracking-wide">Kru Addy</span>
+            <div class="text-[11px] text-gray-300/75 mt-1">รองรับผู้เข้าร่วม 2–500 คน • แสดงของขวัญครบทุกชิ้นพร้อมกัน • ประมวลผลกล้องภายในอุปกรณ์เพื่อความเป็นส่วนตัว</div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SCREEN 02: CAMERA & HAND CALIBRATION       -->
+    <!-- ========================================== -->
+    <section id="screen-calibration" class="hidden relative z-10 h-screen w-screen flex flex-col p-4 pt-8 sm:p-6 sm:pt-9 overflow-y-auto">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-bold gold-text">✋ ทดสอบกล้องและมือ</h2>
+                <p class="text-xs sm:text-sm text-[#A8E4FF]">ตรวจสอบความพร้อมของกล้องจริง และ AI Hand Tracking (MediaPipe)</p>
+            </div>
+            <button onclick="app.openScreen('home')" class="btn-emerald px-4 py-2 rounded-xl text-sm">← กลับหน้าหลัก</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 flex-1 min-h-0">
+            <!-- Camera Preview -->
+            <div class="lg:col-span-2 relative rounded-2xl overflow-hidden glass border border-[#F0CB75]/45 min-h-[280px] flex items-center justify-center bg-black/60">
+                <video id="cal-video" autoplay playsinline muted class="w-full h-full object-cover"></video>
+                <canvas id="cal-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+                <div id="cal-status-badge" class="absolute top-3 left-3 px-3 py-1.5 rounded-full glass text-xs font-semibold flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-yellow-400 animate-pulse"></span> กำลังตรวจสอบกล้อง...
+                </div>
+                <div class="absolute bottom-3 left-3 right-3 flex flex-wrap justify-center gap-2">
+                    <span id="test-open" class="px-3 py-1 rounded-full glass text-xs">✋ แบมือ: รอ</span>
+                    <span id="test-pinch" class="px-3 py-1 rounded-full glass text-xs">🤏 จีบนิ้ว: รอ</span>
+                    <span id="test-two" class="px-3 py-1 rounded-full glass text-xs">👐 สองมือ/แหวก: รอ</span>
+                </div>
+            </div>
+
+            <!-- Controls & Checklist -->
+            <div class="glass rounded-2xl p-4 sm:p-5 flex flex-col gap-4 overflow-y-auto">
+                <div>
+                    <label for="cal-camera-select" class="text-xs text-[#A8E4FF] block mb-1">เลือกอุปกรณ์กล้อง</label>
+                    <select id="cal-camera-select" onchange="cameraSystem.switchDevice(this.value)" class="w-full bg-[#061A16] border border-[#F0CB75]/40 rounded-xl p-2.5 text-sm text-white">
+                        <option value="">กำลังค้นหากล้อง...</option>
+                    </select>
+                </div>
+                <div class="flex gap-2">
+                    <button onclick="cameraSystem.start('cal-video')" class="btn-gold flex-1 py-2.5 rounded-xl text-sm">เปิดกล้องใหม่</button>
+                    <button onclick="cameraSystem.toggleMirror()" class="btn-emerald px-4 py-2.5 rounded-xl text-sm">Mirror: <span id="cal-mirror-label">ON</span></button>
+                </div>
+                <div class="border-t border-white/10 pt-3">
+                    <label for="cal-pinch-range" class="text-xs text-[#A8E4FF] block mb-1">ความไวการจีบนิ้ว (Pinch Sensitivity): <span id="cal-pinch-val">0.45</span></label>
+                    <input id="cal-pinch-range" type="range" min="0.25" max="0.75" step="0.02" value="0.45" oninput="app.setPinchSensitivity(this.value)" class="w-full accent-[#F0CB75]">
+                </div>
+                <div class="glass-light rounded-xl p-3 text-xs space-y-1.5 text-gray-200">
+                    <div class="font-bold text-[#F0CB75]">สถานะระบบ:</div>
+                    <div id="cal-cam-info">กล้อง: ยังไม่เปิด</div>
+                    <div id="cal-ai-info">AI Hand Tracking: รอโหลดโมเดล MediaPipe</div>
+                    <div class="text-[11px] text-[#A8E4FF] pt-1">หมายเหตุ: หากไม่พบกล้องหรือไม่ได้รับอนุญาต ระบบจะสลับเป็น Mouse / Touch Fallback ให้ใช้งานต่อได้ทันที</div>
+                </div>
+                <button onclick="app.startAR()" class="btn-gold py-3 rounded-xl text-base mt-auto">🎄 เข้าสู่หน้า AR Gift Arena 2027</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SCREEN 03: AR GIFT ARENA                   -->
+    <!-- ========================================== -->
+    <section id="screen-ar" class="hidden fixed inset-0 z-20 overflow-hidden bg-[#061A16]">
+        <!-- Real Camera Background -->
+        <video id="ar-video" autoplay playsinline muted class="absolute inset-0 w-full h-full object-cover"></video>
+        <!-- Fallback Festive Holiday Gradient when camera is off/unavailable -->
+        <div id="ar-fallback-bg" class="absolute inset-0 bg-holiday-2027 opacity-95 pointer-events-none"></div>
+
+        <!-- AR Interactive Gift Canvas (All gifts up to 500, physics, holiday sparkle, confirm box & hand cursor) -->
+        <canvas id="ar-canvas" class="absolute inset-0 w-full h-full touch-none"></canvas>
+
+        <!-- Top HUD -->
+        <div class="absolute top-0 left-0 right-0 p-2 sm:p-3 flex flex-wrap items-center justify-between gap-2 pointer-events-none z-30">
+            <!-- Current Player Card -->
+            <div class="glass rounded-2xl px-3 py-2 sm:px-4 sm:py-2.5 flex items-center gap-3 pointer-events-auto max-w-md border-[#F0CB75]/55">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-[#E63946] to-[#9E1B32] border border-[#FFF0B3]/70 flex items-center justify-center text-lg shrink-0 shadow">
+                    🎅
+                </div>
+                <div class="min-w-0">
+                    <div class="text-[10px] sm:text-xs text-[#A8E4FF] leading-tight">ผู้จับปัจจุบัน</div>
+                    <div id="ar-current-player" class="text-sm sm:text-base font-bold text-[#F0CB75] truncate">กรุณาเลือกผู้จับก่อนเริ่ม</div>
+                </div>
+                <button onclick="app.openPlayerPicker()" class="btn-gold px-3 py-1.5 rounded-xl text-xs sm:text-sm shrink-0 ml-1">
+                    เลือกผู้จับ
+                </button>
+            </div>
+
+            <!-- Stats & Status -->
+            <div class="flex items-center gap-2 pointer-events-auto">
+                <div class="glass rounded-xl px-3 py-1.5 text-center hidden md:block">
+                    <div class="text-[10px] text-[#F0CB75]">จับสำเร็จ</div>
+                    <div id="ar-stat-done" class="text-sm font-bold text-[#F0CB75]">0</div>
+                </div>
+                <div class="glass rounded-xl px-3 py-1.5 text-center">
+                    <div class="text-[10px] text-emerald-300">ของขวัญคงเหลือ</div>
+                    <div id="ar-stat-remain" class="text-sm font-bold text-emerald-300">0</div>
+                </div>
+                <div id="ar-tracking-badge" class="glass rounded-xl px-2.5 py-1.5 text-[11px] flex items-center gap-1.5">
+                    <span id="ar-tracking-dot" class="w-2 h-2 rounded-full bg-yellow-400"></span>
+                    <span id="ar-tracking-text">Mouse/Touch</span>
+                </div>
+            </div>
+
+            <!-- Quick Controls -->
+            <div class="flex items-center gap-1.5 pointer-events-auto">
+                <button onclick="app.undoLastDraw()" class="glass-light p-2 rounded-xl text-sm" title="ย้อนกลับรายการล่าสุด (Undo)">↩️</button>
+                <button onclick="app.toggleSound()" id="ar-sound-btn" class="glass-light p-2 rounded-xl text-sm" title="เปิด/ปิดเสียง">🔊</button>
+                <button onclick="app.togglePause()" id="ar-pause-btn" class="glass-light p-2 rounded-xl text-sm" title="หยุดชั่วคราว">⏸️</button>
+                <button onclick="app.toggleFullscreen()" class="glass-light p-2 rounded-xl text-sm" title="เต็มจอ">⛶</button>
+                <button onclick="app.exitAR()" class="btn-red px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold" title="กลับหน้าหลัก">🏠</button>
+            </div>
+        </div>
+
+        <!-- Subtle Credit Bottom Left (Updated to Kru Addy) -->
+        <div class="absolute bottom-2 left-3 text-[11px] text-white/80 pointer-events-none z-30 drop-shadow">
+            🎄 2027 • จัดทำโดย <span class="text-[#F0CB75] font-bold">Kru Addy</span>
+        </div>
+
+        <!-- Small Screen Warning Banner for >120 gifts -->
+        <div id="ar-small-screen-tip" class="hidden absolute bottom-2 right-3 glass rounded-lg px-2.5 py-1 text-[10px] text-[#A8E4FF] pointer-events-none z-30">
+            แนะนำใช้เต็มจอ (Fullscreen) หรือจอขนาดใหญ่เพื่อความสะดวกในการหยิบ
+        </div>
+
+        <!-- Floating Player Selection Panel (Free Player Selection) -->
+        <div id="player-picker-overlay" class="hidden fixed inset-0 bg-black/65 backdrop-blur-sm z-40 items-center justify-center p-3 sm:p-6">
+            <div class="glass rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col p-4 sm:p-6 border border-[#F0CB75]/55">
+                <div class="flex items-center justify-between mb-3">
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold gold-text">เลือกผู้จับ (อิสระ)</h3>
+                        <p class="text-xs text-[#A8E4FF]">เหลือผู้ที่ยังไม่ได้จับ <span id="picker-remain-count" class="font-bold text-white">0</span> คน</p>
+                    </div>
+                    <button onclick="app.closePlayerPicker()" class="p-2 rounded-xl glass-light hover:border-red-400 text-lg">✕</button>
+                </div>
+                <div class="flex flex-wrap gap-2 mb-3">
+                    <input id="picker-search" type="text" oninput="app.renderPlayerPicker()" placeholder="ค้นหาชื่อจริง, ชื่อเล่น, หมายเลข หรือกลุ่ม..." class="flex-1 min-w-[180px] bg-[#061A16] border border-[#F0CB75]/40 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-[#F0CB75]">
+                    <button onclick="app.pickRandomPlayer()" class="btn-gold px-4 py-2 rounded-xl text-sm">🎲 สุ่มผู้จับ</button>
+                </div>
+                <div id="picker-list" class="flex-1 overflow-y-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 pr-1">
+                    <!-- Dynamic items -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Self Draw Alert Overlay -->
+        <div id="self-draw-overlay" class="hidden fixed inset-0 z-50 items-center justify-center p-4 pointer-events-none">
+            <div class="glass rounded-3xl p-6 sm:p-8 text-center border-2 border-[#D62839] animate-shake max-w-md w-full pointer-events-auto">
+                <div class="text-6xl mb-3">😲</div>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#FF6B7B]">อ้าว! จับได้ตัวเองนี่นา</h3>
+                <p class="text-white/90 text-base sm:text-lg mt-2">ลองหยิบของขวัญใหม่อีกครั้ง</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SCREEN 04: CINEMATIC RESULT REVEAL         -->
+    <!-- ========================================== -->
+    <div id="reveal-overlay" class="hidden fixed inset-0 z-[60] items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+        <div class="glass rounded-3xl p-6 sm:p-10 text-center max-w-xl w-full border-2 border-[#F0CB75] relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-b from-[#D62839]/25 via-[#F0CB75]/10 to-[#0E3D31]/35 pointer-events-none"></div>
+            <div class="relative z-10">
+                <div class="inline-block px-3 py-0.5 rounded-full holiday-2027-badge text-[11px] font-semibold text-[#FFF5CC] mb-2">
+                    🎄 Christmas & New Year 2027 🎆
+                </div>
+                <div id="reveal-phase-label" class="text-sm sm:text-base text-[#A8E4FF] font-semibold tracking-wider mb-2">กำลังเปิดกล่องของขวัญ...</div>
+                <div id="reveal-gift-emoji" class="text-7xl sm:text-8xl my-4 animate-bounce">🎁</div>
+                <div id="reveal-result-box" class="hidden">
+                    <div class="text-base sm:text-xl text-[#F0CB75] font-semibold">ยินดีด้วย! คุณจับได้</div>
+                    <div id="reveal-recipient-main" class="text-3xl sm:text-5xl font-extrabold my-3 gold-text leading-tight">หมายเลข 001</div>
+                    <div id="reveal-recipient-sub" class="text-sm sm:text-lg text-[#A8E4FF] mb-6"></div>
+                    <div class="text-xs text-gray-200 mb-6">ผู้จับ: <span id="reveal-giver-name" class="text-white font-semibold"></span></div>
+                    <button onclick="app.nextAfterReveal()" class="btn-gold px-8 py-3.5 rounded-2xl text-lg font-bold w-full sm:w-auto">
+                        เลือกผู้จับคนถัดไป →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SCREEN 05: TEACHER ADMIN (PARTICIPANTS)    -->
+    <!-- ========================================== -->
+    <section id="screen-admin" class="hidden relative z-10 h-screen w-screen flex flex-col p-4 pt-8 sm:p-6 sm:pt-9 overflow-y-auto">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-bold gold-text">👥 จัดการรายชื่อผู้เข้าร่วม (2–500 คน)</h2>
+                <p class="text-xs sm:text-sm text-[#A8E4FF]">กรอกจำนวนเพื่อสร้างหมายเลขอัตโนมัติ หรือจัดการรายชื่อได้ตามต้องการ</p>
+            </div>
+            <div class="flex gap-2">
+                <button onclick="app.openScreen('results')" class="btn-emerald px-4 py-2 rounded-xl text-sm">🏆 ผลการจับ</button>
+                <button onclick="app.openScreen('home')" class="btn-emerald px-4 py-2 rounded-xl text-sm">← กลับหน้าหลัก</button>
+            </div>
+        </div>
+
+        <!-- Auto Number Generator Card -->
+        <div class="glass rounded-2xl p-4 sm:p-5 mb-4 border border-[#F0CB75]/55">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div class="flex-1">
+                    <label for="num-gen-input" class="text-sm font-bold text-[#F0CB75] block mb-1">
+                        ⚡ สร้างหมายเลขอัตโนมัติ — ไม่ต้องกรอกรายชื่อ
+                    </label>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="text-sm text-white/90">จำนวนผู้เข้าร่วม</span>
+                            <input id="num-gen-input" type="number" min="2" max="500" step="1" value="30" class="w-28 bg-[#061A16] border border-[#F0CB75]/60 rounded-xl px-3 py-2 text-base font-bold text-white text-center focus:outline-none">
+                            <span class="text-xs text-[#A8E4FF]">คน (2–500)</span>
+                        </div>
+                        <button onclick="app.generateNumbers()" class="btn-gold px-5 py-2.5 rounded-xl text-sm font-bold">
+                            สร้างหมายเลขอัตโนมัติ
+                        </button>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="app.generateMockData(30)" class="glass-light px-3 py-2 rounded-xl text-xs">จำลอง 30 คน</button>
+                    <button onclick="app.generateMockData(200)" class="glass-light px-3 py-2 rounded-xl text-xs">จำลอง 200 คน</button>
+                    <button onclick="app.generateMockData(500)" class="glass-light px-3 py-2 rounded-xl text-xs">จำลอง 500 คน</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Single / Bulk & Search -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 flex-1 min-h-0">
+            <!-- Left: Add Form & Tools -->
+            <div class="glass rounded-2xl p-4 flex flex-col gap-3">
+                <h3 class="font-bold text-[#F0CB75]">เพิ่มรายชื่อทีละคน</h3>
+                <div class="grid grid-cols-2 gap-2">
+                    <input id="add-no" type="text" placeholder="หมายเลข (เช่น 001)" class="bg-[#061A16] border border-white/20 rounded-xl px-3 py-2 text-sm text-white">
+                    <input id="add-group" type="text" placeholder="ห้อง/กลุ่ม (ไม่บังคับ)" class="bg-[#061A16] border border-white/20 rounded-xl px-3 py-2 text-sm text-white">
+                </div>
+                <input id="add-name" type="text" placeholder="ชื่อจริง (ไม่บังคับ)" class="bg-[#061A16] border border-white/20 rounded-xl px-3 py-2 text-sm text-white">
+                <input id="add-nick" type="text" placeholder="ชื่อเล่น (ไม่บังคับ)" class="bg-[#061A16] border border-white/20 rounded-xl px-3 py-2 text-sm text-white">
+                <button onclick="app.addSingleParticipant()" class="btn-emerald py-2 rounded-xl text-sm font-semibold">+ เพิ่มผู้เข้าร่วม</button>
+
+                <div class="border-t border-white/10 pt-3">
+                    <h3 class="font-bold text-[#F0CB75] text-sm mb-1">วางรายชื่อหลายบรรทัด</h3>
+                    <textarea id="bulk-names" rows="4" placeholder="1 บรรทัดต่อ 1 คน เช่น&#10;สมชาย ใจดี&#10;สมหญิง รักเรียน" class="w-full bg-[#061A16] border border-white/20 rounded-xl p-2.5 text-xs text-white"></textarea>
+                    <button onclick="app.addBulkParticipants()" class="btn-emerald w-full py-2 rounded-xl text-xs mt-1.5">นำเข้ารายชื่อที่วาง</button>
+                </div>
+
+                <div class="border-t border-white/10 pt-3 flex flex-col gap-2">
+                    <label class="btn-emerald py-2 rounded-xl text-xs text-center cursor-pointer">
+                        📂 นำเข้า CSV
+                        <input type="file" accept=".csv,.txt" class="hidden" onchange="app.importCSV(event)">
+                    </label>
+                    <button onclick="app.resetActivityConfirm()" class="btn-red py-2 rounded-xl text-xs">🗑️ ล้างรายชื่อ / เริ่มกิจกรรมใหม่</button>
+                </div>
+            </div>
+
+            <!-- Right: Participant Table -->
+            <div class="lg:col-span-2 glass rounded-2xl p-4 flex flex-col min-h-[300px]">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <div class="text-sm font-semibold text-[#A8E4FF]">
+                        ทั้งหมด <span id="admin-count-total" class="text-white font-bold">0</span> คน |
+                        จับแล้ว <span id="admin-count-done" class="text-[#F0CB75] font-bold">0</span> |
+                        คงเหลือ <span id="admin-count-remain" class="text-emerald-300 font-bold">0</span>
+                    </div>
+                    <input id="admin-search" type="text" oninput="app.renderAdminList()" placeholder="ค้นหาหมายเลขหรือชื่อ..." class="bg-[#061A16] border border-white/25 rounded-xl px-3 py-1.5 text-xs text-white w-48">
+                </div>
+                <div class="flex-1 overflow-y-auto border border-white/10 rounded-xl">
+                    <table class="w-full text-left text-xs sm:text-sm">
+                        <thead class="bg-[#0E3D31]/90 sticky top-0 text-[#F0CB75]">
+                            <tr>
+                                <th class="p-2.5">หมายเลข</th>
+                                <th class="p-2.5">ชื่อ / ข้อมูล</th>
+                                <th class="p-2.5">สถานะ</th>
+                                <th class="p-2.5 text-right">จัดการ</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-table-body" class="divide-y divide-white/10"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SCREEN 06: RESULT CENTER                   -->
+    <!-- ========================================== -->
+    <section id="screen-results" class="hidden relative z-10 h-screen w-screen flex flex-col p-4 pt-8 sm:p-6 sm:pt-9 overflow-y-auto">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-bold gold-text">🏆 สรุปผลการจับฉลาก 2027</h2>
+                <p class="text-xs sm:text-sm text-[#A8E4FF]">ค้นหา ส่งออก CSV สำรองและกู้คืนข้อมูล JSON</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <button onclick="app.exportCSV()" class="btn-gold px-4 py-2 rounded-xl text-xs sm:text-sm">📥 ดาวน์โหลด CSV</button>
+                <button onclick="app.backupJSON()" class="btn-emerald px-4 py-2 rounded-xl text-xs sm:text-sm">💾 สำรอง JSON</button>
+                <label class="btn-emerald px-4 py-2 rounded-xl text-xs sm:text-sm cursor-pointer">
+                    📤 กู้คืน JSON
+                    <input type="file" accept=".json" class="hidden" onchange="app.restoreJSON(event)">
+                </label>
+                <button onclick="app.openScreen('home')" class="btn-red px-4 py-2 rounded-xl text-xs sm:text-sm">← หน้าหลัก</button>
+            </div>
+        </div>
+
+        <div class="glass rounded-2xl p-4 flex-1 flex flex-col min-h-0">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="text-sm text-[#A8E4FF]">บันทึกแล้ว <span id="res-count" class="font-bold text-[#F0CB75]">0</span> รายการ</div>
+                <input id="res-search" type="text" oninput="app.renderResults()" placeholder="ค้นหาผู้จับหรือผู้รับ..." class="bg-[#061A16] border border-white/25 rounded-xl px-3 py-1.5 text-sm text-white w-60">
+            </div>
+            <div class="flex-1 overflow-y-auto border border-white/10 rounded-xl">
+                <table class="w-full text-left text-xs sm:text-sm">
+                    <thead class="bg-[#0E3D31]/90 sticky top-0 text-[#F0CB75]">
+                        <tr>
+                            <th class="p-3">#</th>
+                            <th class="p-3">ผู้จับ</th>
+                            <th class="p-3">จับได้ (ผู้รับ)</th>
+                            <th class="p-3">เวลา</th>
+                        </tr>
+                    </thead>
+                    <tbody id="res-table-body" class="divide-y divide-white/10"></tbody>
+                </table>
+            </div>
+            <div class="text-center text-xs text-gray-300 mt-3">
+                จัดทำโดย <span class="text-[#F0CB75] font-bold">Kru Addy</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SETTINGS SCREEN                            -->
+    <!-- ========================================== -->
+    <section id="screen-settings" class="hidden relative z-10 h-screen w-screen flex flex-col p-4 pt-8 sm:p-6 sm:pt-9 overflow-y-auto">
+        <div class="flex items-center justify-between mb-4">
+            <h2 class="text-2xl sm:text-3xl font-bold gold-text">⚙️ ตั้งค่ากิจกรรม</h2>
+            <button onclick="app.openScreen('home')" class="btn-emerald px-4 py-2 rounded-xl text-sm">← กลับหน้าหลัก</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl">
+            <div class="glass rounded-2xl p-5 space-y-4">
+                <h3 class="font-bold text-[#F0CB75]">ข้อมูลกิจกรรมและหน่วยงาน</h3>
+                <div>
+                    <label for="set-event-name" class="text-xs text-[#A8E4FF] block mb-1">ชื่อกิจกรรม</label>
+                    <input id="set-event-name" type="text" oninput="app.saveSettings()" class="w-full bg-[#061A16] border border-white/25 rounded-xl px-3 py-2 text-sm text-white">
+                </div>
+                <div>
+                    <label for="set-org-name" class="text-xs text-[#A8E4FF] block mb-1">ชื่อโรงเรียน / หน่วยงาน</label>
+                    <input id="set-org-name" type="text" oninput="app.saveSettings()" class="w-full bg-[#061A16] border border-white/25 rounded-xl px-3 py-2 text-sm text-white">
+                </div>
+                <div>
+                    <label for="set-logo-upload" class="text-xs text-[#A8E4FF] block mb-1">โลโก้โรงเรียน / หน่วยงาน</label>
+                    <input id="set-logo-upload" type="file" accept="image/*" onchange="app.uploadLogo(event)" class="text-xs text-gray-300">
+                </div>
+            </div>
+            <div class="glass rounded-2xl p-5 space-y-4">
+                <h3 class="font-bold text-[#F0CB75]">การแสดงผลและการควบคุม</h3>
+                <div>
+                    <label for="set-theme" class="text-xs text-[#A8E4FF] block mb-1">ธีมของขวัญ</label>
+                    <select id="set-theme" onchange="app.saveSettings()" class="w-full bg-[#061A16] border border-white/25 rounded-xl px-3 py-2 text-sm text-white">
+                        <option value="xmas2027">Christmas & New Year 2027 (ค่าเริ่มต้น)</option>
+                        <option value="christmas">Christmas (คริสต์มาส)</option>
+                        <option value="newyear">New Year 2027 (ปีใหม่ 2027)</option>
+                        <option value="animals">Cute Animals (สัตว์น่ารัก)</option>
+                        <option value="candy">Candy World (ขนมหวาน)</option>
+                        <option value="space">Space (อวกาศ)</option>
+                        <option value="treasure">Treasure (สมบัติ)</option>
+                        <option value="mixed">Mixed Icons (รวมทุกแบบ)</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="set-player-mode" class="text-xs text-[#A8E4FF] block mb-1">โหมดการเลือกผู้จับ</label>
+                    <select id="set-player-mode" onchange="app.saveSettings()" class="w-full bg-[#061A16] border border-white/25 rounded-xl px-3 py-2 text-sm text-white">
+                        <option value="manual">Manual Selection (เลือกอิสระ - ค่าเริ่มต้น)</option>
+                        <option value="sequential">Sequential (เรียงตามหมายเลข)</option>
+                        <option value="random">Random Player (สุ่มผู้จับ)</option>
+                    </select>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-sm">เปิดเสียงเอฟเฟกต์</span>
+                    <input id="set-sound" type="checkbox" onchange="app.saveSettings()" class="w-5 h-5 accent-[#F0CB75]">
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-sm">อ่านชื่อ/หมายเลขภาษาไทยอัตโนมัติ</span>
+                    <input id="set-tts" type="checkbox" onchange="app.saveSettings()" class="w-5 h-5 accent-[#F0CB75]">
+                </div>
+                <div>
+                    <label for="set-reveal-sec" class="text-xs text-[#A8E4FF] block mb-1">ระยะเวลา Reveal Animation</label>
+                    <select id="set-reveal-sec" onchange="app.saveSettings()" class="w-full bg-[#061A16] border border-white/25 rounded-xl px-3 py-2 text-sm text-white">
+                        <option value="3">3 วินาที (เร็ว)</option>
+                        <option value="5">5 วินาที (มาตรฐาน)</option>
+                        <option value="10">10 วินาที (ตื่นเต้น)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SCREEN 07: GRAND FINALE 2027               -->
+    <!-- ========================================== -->
+    <section id="screen-finale" class="hidden fixed inset-0 z-[70] flex flex-col items-center justify-center p-6 text-center bg-[#061A16]/95">
+        <canvas id="finale-canvas" class="fixed inset-0 w-full h-full pointer-events-none"></canvas>
+        <div class="relative z-10 glass rounded-3xl p-8 sm:p-12 max-w-2xl w-full border-2 border-[#F0CB75]">
+            <div class="inline-block px-4 py-1 rounded-full holiday-2027-badge text-xs sm:text-sm font-semibold text-[#FFF5CC] mb-3">
+                Merry Christmas & Happy New Year 2027
+            </div>
+            <div class="text-6xl mb-3">🎆🎄🎁🥂</div>
+            <h2 class="text-3xl sm:text-5xl font-extrabold gold-text mb-3">สวัสดีปีใหม่ 2027!</h2>
+            <p class="text-[#A8E4FF] text-base sm:text-lg mb-6">ภารกิจจับของขวัญสำเร็จครบทุกคนแล้ว ขอให้มีความสุขตลอดปี 2027</p>
+            <div class="grid grid-cols-3 gap-3 mb-8">
+                <div class="glass-light rounded-2xl p-3">
+                    <div class="text-xs text-[#A8E4FF]">ผู้เข้าร่วม</div>
+                    <div id="fin-total" class="text-2xl sm:text-3xl font-bold text-white">0</div>
+                </div>
+                <div class="glass-light rounded-2xl p-3">
+                    <div class="text-xs text-[#F0CB75]">จับสำเร็จ</div>
+                    <div id="fin-done" class="text-2xl sm:text-3xl font-bold text-[#F0CB75]">0</div>
+                </div>
+                <div class="glass-light rounded-2xl p-3">
+                    <div class="text-xs text-emerald-300">ของขวัญคงเหลือ</div>
+                    <div class="text-2xl sm:text-3xl font-bold text-emerald-300">0</div>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 mb-6">
+                <button onclick="app.openScreen('results')" class="btn-gold px-6 py-3 rounded-2xl text-base">ดูผลการจับ</button>
+                <button onclick="app.exportCSV()" class="btn-emerald px-6 py-3 rounded-2xl text-base">ดาวน์โหลดผลการจับ</button>
+                <button onclick="app.openScreen('home')" class="glass-light px-6 py-3 rounded-2xl text-base">กลับหน้าหลัก</button>
+            </div>
+            <div class="text-xs sm:text-sm text-gray-200">
+                จัดทำโดย <span class="text-[#F0CB75] font-bold">Kru Addy</span>
+            </div>
+        </div>
+    </section>
+
+    <script>
+    // =========================================================================
+    // AUDIO SYSTEM (Tone.js Procedural Festive Chimes + Thai Speech Synthesis)
+    // =========================================================================
+    const audioSystem = {
+        enabled: true,
+        ttsEnabled: true,
+        synth: null,
+        init() {
+            try {
+                if (typeof Tone !== 'undefined' && !this.synth) {
+                    this.synth = new Tone.PolySynth(Tone.Synth, {
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.02, decay: 0.15, sustain: 0.18, release: 0.8 }
+                    }).toDestination();
+                    this.synth.volume.value = -8;
+                }
+            } catch (e) {}
+        },
+        play(type) {
+            if (!this.enabled) return;
+            try {
+                if (typeof Tone !== 'undefined' && Tone.context.state !== 'running') {
+                    Tone.start().catch(() => {});
+                }
+                this.init();
+                if (!this.synth) return;
+                const now = Tone.now();
+                if (type === 'hover') {
+                    // Delicate sleigh-bell style twinkle
+                    this.synth.triggerAttackRelease('E6', '32n', now, 0.07);
+                } else if (type === 'grab') {
+                    this.synth.triggerAttackRelease(['E5', 'G5', 'B5'], '16n', now, 0.18);
+                } else if (type === 'drop') {
+                    this.synth.triggerAttackRelease(['G4', 'C5', 'E5'], '16n', now, 0.2);
+                } else if (type === 'charge') {
+                    // Festive rising chime buildup
+                    this.synth.triggerAttackRelease('C5', '8n', now, 0.2);
+                    this.synth.triggerAttackRelease('D5', '8n', now + 0.18, 0.24);
+                    this.synth.triggerAttackRelease('E5', '8n', now + 0.36, 0.28);
+                    this.synth.triggerAttackRelease('G5', '4n', now + 0.56, 0.34);
+                } else if (type === 'reveal') {
+                    // Joyful Christmas & New Year fanfare chord
+                    this.synth.triggerAttackRelease(['C5', 'E5', 'G5', 'C6'], '4n', now, 0.34);
+                    this.synth.triggerAttackRelease(['E5', 'G5', 'B5', 'E6'], '2n', now + 0.22, 0.36);
+                } else if (type === 'selfdraw') {
+                    this.synth.triggerAttackRelease('Eb4', '8n', now, 0.3);
+                    this.synth.triggerAttackRelease('D4', '4n', now + 0.15, 0.3);
+                }
+            } catch (e) {}
+        },
+        speak(text) {
+            if (!this.ttsEnabled || !this.enabled || !('speechSynthesis' in window)) return;
+            try {
+                window.speechSynthesis.cancel();
+                const utter = new SpeechSynthesisUtterance(text);
+                utter.lang = 'th-TH';
+                utter.rate = 0.95;
+                window.speechSynthesis.speak(utter);
+            } catch (e) {}
+        }
+    };
+
+    // =========================================================================
+    // CAMERA & AI HAND TRACKING SYSTEM (Real getUserMedia + MediaPipe)
+    // =========================================================================
+    const cameraSystem = {
+        stream: null,
+        mirror: true,
+        deviceId: '',
+        activeVideoId: '',
+        aiReady: false,
+        handLandmarker: null,
+        hands: [], // normalized { x, y, pinchDist, isPinching, landmarks }
+        async listDevices() {
+            try {
+                if (!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) return;
+                const devices = await navigator.mediaDevices.enumerateDevices();
+                const cams = devices.filter(d => d.kind === 'videoinput');
+                const sel = document.getElementById('cal-camera-select');
+                if (sel) {
+                    sel.innerHTML = cams.length
+                        ? cams.map((c, i) => `<option value="${c.deviceId}">${c.label || 'กล้องตัวที่ ' + (i + 1)}</option>`).join('')
+                        : `<option value="">ไม่พบกล้องในอุปกรณ์</option>`;
+                }
+            } catch (e) {}
+        },
+        async start(videoId) {
+            this.stop();
+            this.activeVideoId = videoId;
+            const videoEl = document.getElementById(videoId);
+            if (!videoEl || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+                this.updateStatus(false, 'เบราว์เซอร์ไม่รองรับกล้อง (ใช้ Mouse/Touch แทน)');
+                return false;
+            }
+            try {
+                const constraints = {
+                    video: {
+                        deviceId: this.deviceId ? { exact: this.deviceId } : undefined,
+                        width: { ideal: 1280 },
+                        height: { ideal: 720 },
+                        facingMode: 'user'
+                    },
+                    audio: false
+                };
+                this.stream = await navigator.mediaDevices.getUserMedia(constraints);
+                videoEl.srcObject = this.stream;
+                await videoEl.play();
+                this.applyMirror();
+                await this.listDevices();
+                this.updateStatus(true, 'กล้องพร้อมใช้งาน • กำลังโหลด AI Hand Tracking...');
+                const fb = document.getElementById('ar-fallback-bg');
+                if (fb) fb.classList.add('opacity-20');
+                this.initMediaPipe();
+                return true;
+            } catch (err) {
+                this.updateStatus(false, 'ไม่ได้รับอนุญาตเปิดกล้อง (ใช้งานด้วย Mouse/Touch ได้ทันที)');
+                const fb = document.getElementById('ar-fallback-bg');
+                if (fb) fb.classList.remove('opacity-20');
+                return false;
+            }
+        },
+        stop() {
+            if (this.stream) {
+                this.stream.getTracks().forEach(t => t.stop());
+                this.stream = null;
+            }
+            ['ar-video', 'cal-video'].forEach(id => {
+                const v = document.getElementById(id);
+                if (v) v.srcObject = null;
+            });
+        },
+        switchDevice(id) {
+            this.deviceId = id;
+            if (this.activeVideoId) this.start(this.activeVideoId);
+        },
+        toggleMirror() {
+            this.mirror = !this.mirror;
+            this.applyMirror();
+            const lbl = document.getElementById('cal-mirror-label');
+            if (lbl) lbl.textContent = this.mirror ? 'ON' : 'OFF';
+        },
+        applyMirror() {
+            ['ar-video', 'cal-video'].forEach(id => {
+                const v = document.getElementById(id);
+                if (v) v.classList.toggle('no-mirror', !this.mirror);
+            });
+        },
+        updateStatus(camOk, msg) {
+            const calBadge = document.getElementById('cal-status-badge');
+            const calCamInfo = document.getElementById('cal-cam-info');
+            if (calBadge) calBadge.innerHTML = `<span class="w-2.5 h-2.5 rounded-full ${camOk ? 'bg-emerald-400' : 'bg-red-400'}"></span> ${msg}`;
+            if (calCamInfo) calCamInfo.textContent = `กล้อง: ${camOk ? 'เชื่อมต่อแล้ว' : 'ยังไม่พร้อมใช้งาน'}`;
+        },
+        async initMediaPipe() {
+            if (this.aiReady || this.handLandmarker) return;
+            try {
+                const vision = await import('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs');
+                const filesetResolver = await vision.FilesetResolver.forVisionTasks(
+                    'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm'
+                );
+                this.handLandmarker = await vision.HandLandmarker.createFromOptions(filesetResolver, {
+                    baseOptions: {
+                        modelAssetPath: 'https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task',
+                        delegate: 'GPU'
+                    },
+                    runningMode: 'VIDEO',
+                    numHands: 2,
+                    minHandDetectionConfidence: 0.5,
+                    minHandPresenceConfidence: 0.5,
+                    minTrackingConfidence: 0.5
+                });
+                this.aiReady = true;
+                const aiInfo = document.getElementById('cal-ai-info');
+                if (aiInfo) aiInfo.textContent = 'AI Hand Tracking: พร้อมทำงานจริง (MediaPipe)';
+                const dot = document.getElementById('ar-tracking-dot');
+                const txt = document.getElementById('ar-tracking-text');
+                if (dot) dot.className = 'w-2 h-2 rounded-full bg-emerald-400';
+                if (txt) txt.textContent = 'AI Hand Active';
+            } catch (e) {
+                const aiInfo = document.getElementById('cal-ai-info');
+                if (aiInfo) aiInfo.textContent = 'AI Hand Tracking: โหลดโมเดลไม่สำเร็จ (ใช้ Mouse/Touch แทน)';
+            }
+        },
+        detect(videoEl) {
+            if (!this.aiReady || !this.handLandmarker || !videoEl || videoEl.readyState < 2) {
+                this.hands = [];
+                return;
+            }
+            try {
+                const res = this.handLandmarker.detectForVideo(videoEl, performance.now());
+                const detected = [];
+                if (res && res.landmarks) {
+                    for (const lm of res.landmarks) {
+                        const thumb = lm[4], index = lm[8], wrist = lm[0], mid = lm[9];
+                        const handSize = Math.hypot(mid.x - wrist.x, mid.y - wrist.y) || 0.1;
+                        const pinchDist = Math.hypot(thumb.x - index.x, thumb.y - index.y) / handSize;
+                        let px = (thumb.x + index.x) / 2;
+                        let py = (thumb.y + index.y) / 2;
+                        if (this.mirror) px = 1 - px;
+                        const isPinching = pinchDist < app.state.settings.pinchSensitivity;
+                        detected.push({ x: px, y: py, pinchDist, isPinching, landmarks: lm });
+                    }
+                }
+                this.hands = detected;
+            } catch (e) {}
+        }
+    };
+
+    // =========================================================================
+    // GIFT ICONS BY THEME (Featuring Christmas & New Year 2027 Default)
+    // =========================================================================
+    const GIFT_THEMES = {
+        xmas2027: ['🎁', '🎄', '🎅', '🎆', '🎉', '⛄', '🦌', '✨', '🥂', '🎊', '🔔', '⭐', '👑', '❄️', '💎', '🎀'],
+        christmas: ['🎁', '🎄', '🎅', '⛄', '🦌', '🔔', '❄️', '⭐', '🎀', '🧦'],
+        newyear: ['🎁', '🎆', '🎉', '🎊', '✨', '🥂', '⭐', '👑', '💎', '🎈'],
+        animals: ['🧸', '🐶', '🐱', '🐼', '🦊', '🐰', '🦁', '🐸', '🐧', '🦄'],
+        candy: ['🍬', '🍭', '🍩', '🧁', '🍪', '🍫', '🍰', '🍦', '🍓', '🎁'],
+        space: ['🚀', '🌟', '🪐', '👽', '🛸', '🌙', '☄️', '💎', '⭐', '🎁'],
+        treasure: ['💎', '👑', '🪙', '🗝️', '🏆', '🎁', '💰', '💍', '⭐', '🔮'],
+        mixed: ['🎁', '🧸', '🎅', '🎄', '⛄', '🦌', '⭐', '💎', '🍬', '🔔', '❄️', '🎈', '🎆', '👑', '🏆']
+    };
+
+    // =========================================================================
+    // MAIN APPLICATION (Draw Engine, State, Storage, UI)
+    // =========================================================================
+    const STORAGE_KEY = 'ar_gift_party_2027_kruaddy_data';
+
+    const app = {
+        state: {
+            participants: [], // { id, number, name, nickname, group, hasGiven, hasReceived }
+            results: [],      // { id, giverId, recipientId, giftId, timestamp }
+            currentPlayerId: null,
+            undoStack: [],
+            settings: {
+                eventName: 'กิจกรรมจับฉลากคริสต์มาส & ปีใหม่ 2027',
+                orgName: '',
+                logoData: '',
+                theme: 'xmas2027',
+                playerMode: 'manual',
+                sound: true,
+                tts: true,
+                revealSec: 5,
+                pinchSensitivity: 0.45
+            }
+        },
+        paused: false,
+        interactionState: 'IDLE', // IDLE | GRABBED | VALIDATING | REVEAL | PAUSED
+
+        init() {
+            this.buildFairyLights();
+            this.loadData();
+            if (this.state.participants.length === 0) {
+                // Default ready-to-play 30 numbered participants
+                this._createNumberedParticipants(30);
+                this.saveData();
+            }
+            this.syncSettingsUI();
+            this.updateAllCounters();
+            this.startAmbientHolidayCanvas();
+            window.addEventListener('resize', () => {
+                this.buildFairyLights();
+                if (!document.getElementById('screen-ar').classList.contains('hidden')) {
+                    arEngine.resize();
+                    arEngine.layoutGifts();
+                }
+            });
+            // Calibration loop
+            setInterval(() => this.calibrationLoop(), 50);
+        },
+
+        // Create twinkling Christmas & New Year lights along the top edge
+        buildFairyLights() {
+            const bar = document.getElementById('fairy-lights-bar');
+            if (!bar) return;
+            const count = Math.max(12, Math.floor(window.innerWidth / 58));
+            const classes = ['bulb-red', 'bulb-gold', 'bulb-green', 'bulb-ice'];
+            bar.innerHTML = Array.from({ length: count }, (_, i) => {
+                const cls = classes[i % classes.length];
+                const delay = (i * 0.25) % 2.4;
+                return `<span class="bulb ${cls}" style="animation-delay:${delay.toFixed(2)}s"></span>`;
+            }).join('');
+        },
+
+        // ---------------- STORAGE ----------------
+        saveData() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(this.state));
+            } catch (e) {}
+        },
+        loadData() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (parsed && Array.isArray(parsed.participants)) {
+                        this.state = {
+                            ...this.state,
+                            ...parsed,
+                            settings: { ...this.state.settings, ...(parsed.settings || {}) }
+                        };
+                    }
+                }
+            } catch (e) {}
+        },
+
+        // ---------------- UI HELPERS ----------------
+        toast(msg, type = 'info') {
+            const c = document.getElementById('toast-container');
+            const el = document.createElement('div');
+            const colors = {
+                info: 'border-[#A8E4FF]/60 text-white',
+                success: 'border-emerald-400 text-emerald-200',
+                error: 'border-red-400 text-red-200',
+                warn: 'border-[#F0CB75] text-[#F0CB75]'
+            };
+            el.className = `glass rounded-xl px-4 py-2.5 text-sm border ${colors[type] || colors.info} shadow-xl pointer-events-auto transition-all`;
+            el.textContent = msg;
+            c.appendChild(el);
+            setTimeout(() => { el.style.opacity = '0'; setTimeout(() => el.remove(), 300); }, 3000);
+        },
+        showModal(title, message, isConfirm = false) {
+            return new Promise(resolve => {
+                const overlay = document.getElementById('modal-overlay');
+                document.getElementById('modal-title').textContent = title;
+                document.getElementById('modal-message').textContent = message;
+                const cancelBtn = document.getElementById('modal-cancel');
+                const okBtn = document.getElementById('modal-ok');
+                cancelBtn.classList.toggle('hidden', !isConfirm);
+                overlay.classList.remove('hidden');
+                overlay.classList.add('flex');
+                const cleanup = (val) => {
+                    overlay.classList.add('hidden');
+                    overlay.classList.remove('flex');
+                    okBtn.onclick = null;
+                    cancelBtn.onclick = null;
+                    resolve(val);
+                };
+                okBtn.onclick = () => cleanup(true);
+                cancelBtn.onclick = () => cleanup(false);
+            });
+        },
+        showAbout() {
+            this.showModal(
+                'เกี่ยวกับ AR GIFT PARTY 2027',
+                'AR GIFT PARTY 2027\nMerry Christmas & Happy New Year 2027\nหยิบความสุขรับปีใหม่ด้วยมือคุณ\n\nจัดทำโดย Kru Addy\n\nรองรับผู้เข้าร่วม 2–500 คน\n• สร้างหมายเลขอัตโนมัติได้ทันทีโดยไม่ต้องกรอกชื่อ\n• แสดงของขวัญครบทุกชิ้นพร้อมกันในหน้าเดียว\n• รองรับกล้องจริงและ AI Hand Tracking (MediaPipe)\n• ระบบสำรอง Mouse / Touch ทำงานได้ทุกอุปกรณ์'
+            );
+        },
+        toggleFullscreen() {
+            if (!document.fullscreenElement) {
+                document.documentElement.requestFullscreen?.().catch(() => {});
+            } else {
+                document.exitFullscreen?.().catch(() => {});
+            }
+        },
+        openScreen(name) {
+            if (name !== 'ar' && name !== 'calibration') {
+                cameraSystem.stop();
+            }
+            const lights = document.getElementById('fairy-lights-bar');
+            if (lights) lights.classList.toggle('hidden', name === 'ar');
+
+            ['home', 'calibration', 'ar', 'admin', 'results', 'settings', 'finale'].forEach(s => {
+                const el = document.getElementById('screen-' + s);
+                if (el) el.classList.toggle('hidden', s !== name);
+            });
+            if (name === 'home') this.updateAllCounters();
+            if (name === 'admin') this.renderAdminList();
+            if (name === 'results') this.renderResults();
+            if (name === 'calibration') cameraSystem.start('cal-video');
+            if (name === 'finale') this.launchFinale();
+        },
+        formatDisplayName(p) {
+            if (!p) return '-';
+            const num = `หมายเลข ${p.number}`;
+            if (p.name && p.name.trim()) {
+                return `${num} — ${p.name.trim()}`;
+            }
+            return num;
+        },
+        formatSubInfo(p) {
+            if (!p) return '';
+            const parts = [];
+            if (p.nickname) parts.push(`(${p.nickname})`);
+            if (p.group) parts.push(p.group);
+            return parts.join(' ');
+        },
+        updateAllCounters() {
+            const total = this.state.participants.length;
+            const done = this.state.results.length;
+            const remain = Math.max(0, total - done);
+            const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+            setTxt('home-stat-total', total);
+            setTxt('home-stat-done', done);
+            setTxt('home-stat-remain', remain);
+            setTxt('ar-stat-done', done);
+            setTxt('ar-stat-remain', remain);
+            setTxt('admin-count-total', total);
+            setTxt('admin-count-done', done);
+            setTxt('admin-count-remain', remain);
+            setTxt('home-event-name', this.state.settings.eventName || 'กิจกรรมจับฉลากคริสต์มาส & ปีใหม่ 2027');
+            setTxt('home-org-name', this.state.settings.orgName || '');
+            const logoImg = document.getElementById('home-logo-img');
+            if (logoImg) {
+                if (this.state.settings.logoData) {
+                    logoImg.src = this.state.settings.logoData;
+                    logoImg.classList.remove('hidden');
+                } else {
+                    logoImg.classList.add('hidden');
+                }
+            }
+            const cur = this.state.participants.find(p => p.id === this.state.currentPlayerId && !p.hasGiven);
+            setTxt('ar-current-player', cur ? this.formatDisplayName(cur) : 'กรุณาเลือกผู้จับก่อนเริ่ม');
+            const tip = document.getElementById('ar-small-screen-tip');
+            if (tip) tip.classList.toggle('hidden', remain <= 120);
+        },
+
+        // ---------------- SETTINGS ----------------
+        syncSettingsUI() {
+            const s = this.state.settings;
+            audioSystem.enabled = s.sound;
+            audioSystem.ttsEnabled = s.tts;
+            const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v; };
+            const setChk = (id, v) => { const el = document.getElementById(id); if (el) el.checked = v; };
+            setVal('set-event-name', s.eventName);
+            setVal('set-org-name', s.orgName);
+            setVal('set-theme', GIFT_THEMES[s.theme] ? s.theme : 'xmas2027');
+            setVal('set-player-mode', s.playerMode);
+            setVal('set-reveal-sec', s.revealSec);
+            setChk('set-sound', s.sound);
+            setChk('set-tts', s.tts);
+            const sb = document.getElementById('ar-sound-btn');
+            if (sb) sb.textContent = s.sound ? '🔊' : '🔇';
+            const range = document.getElementById('cal-pinch-range');
+            const pVal = document.getElementById('cal-pinch-val');
+            if (range) range.value = s.pinchSensitivity;
+            if (pVal) pVal.textContent = s.pinchSensitivity;
+        },
+        saveSettings() {
+            const s = this.state.settings;
+            s.eventName = document.getElementById('set-event-name').value;
+            s.orgName = document.getElementById('set-org-name').value;
+            s.theme = document.getElementById('set-theme').value;
+            s.playerMode = document.getElementById('set-player-mode').value;
+            s.revealSec = Number(document.getElementById('set-reveal-sec').value) || 5;
+            s.sound = document.getElementById('set-sound').checked;
+            s.tts = document.getElementById('set-tts').checked;
+            audioSystem.enabled = s.sound;
+            audioSystem.ttsEnabled = s.tts;
+            this.saveData();
+            this.updateAllCounters();
+        },
+        setPinchSensitivity(val) {
+            this.state.settings.pinchSensitivity = parseFloat(val);
+            document.getElementById('cal-pinch-val').textContent = val;
+            this.saveData();
+        },
+        toggleSound() {
+            this.state.settings.sound = !this.state.settings.sound;
+            audioSystem.enabled = this.state.settings.sound;
+            document.getElementById('ar-sound-btn').textContent = this.state.settings.sound ? '🔊' : '🔇';
+            this.saveData();
+        },
+        togglePause() {
+            this.paused = !this.paused;
+            document.getElementById('ar-pause-btn').textContent = this.paused ? '▶️' : '⏸️';
+            this.toast(this.paused ? 'หยุดกิจกรรมชั่วคราว' : 'ดำเนินกิจกรรมต่อ', 'info');
+        },
+        uploadLogo(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                this.state.settings.logoData = e.target.result;
+                this.saveData();
+                this.updateAllCounters();
+                this.toast('อัปโหลดโลโก้สำเร็จ', 'success');
+            };
+            reader.readAsDataURL(file);
+        },
+
+        // ---------------- PARTICIPANT & NUMBER GENERATOR ----------------
+        _createNumberedParticipants(count) {
+            const pad = count >= 100 ? 3 : 2;
+            const list = [];
+            for (let i = 1; i <= count; i++) {
+                list.push({
+                    id: `p_${Date.now()}_${i}_${Math.random().toString(36).slice(2, 6)}`,
+                    number: String(i).padStart(pad, '0'),
+                    name: '',
+                    nickname: '',
+                    group: '',
+                    hasGiven: false,
+                    hasReceived: false
+                });
+            }
+            this.state.participants = list;
+            this.state.results = [];
+            this.state.undoStack = [];
+            this.state.currentPlayerId = null;
+        },
+        async generateNumbers() {
+            const input = document.getElementById('num-gen-input');
+            const raw = input.value.trim();
+            const num = Number(raw);
+            if (!raw || !Number.isInteger(num) || num < 2 || num > 500) {
+                this.showModal('จำนวนไม่ถูกต้อง', 'กรุณากรอกจำนวนผู้เข้าร่วมเป็นจำนวนเต็มตั้งแต่ 2 ถึง 500 คน');
+                return;
+            }
+            if (this.state.results.length > 0) {
+                this.showModal('ไม่สามารถสร้างทับข้อมูลได้', 'กิจกรรมนี้มีผลการจับที่ยืนยันแล้ว กรุณาล้างกิจกรรมใหม่ก่อนหากต้องการสร้างหมายเลขชุดใหม่');
+                return;
+            }
+            if (this.state.participants.length > 0) {
+                const pad = num >= 100 ? 3 : 2;
+                const ok = await this.showModal('ยืนยันการสร้างหมายเลขใหม่', `ต้องการแทนที่รายชื่อเดิมด้วยหมายเลข ${String(1).padStart(pad, '0')}–${String(num).padStart(pad, '0')} จำนวน ${num} คนหรือไม่?`, true);
+                if (!ok) return;
+            }
+            this._createNumberedParticipants(num);
+            this.saveData();
+            this.renderAdminList();
+            this.updateAllCounters();
+            this.toast(`สร้างหมายเลข ${num} คน เรียบร้อยแล้ว!`, 'success');
+        },
+        async generateMockData(count) {
+            if (this.state.results.length > 0) {
+                this.showModal('ไม่สามารถสร้างทับได้', 'มีผลการจับที่ยืนยันแล้ว กรุณาล้างกิจกรรมใหม่ก่อน');
+                return;
+            }
+            const ok = await this.showModal('สร้างข้อมูลจำลอง', `ต้องการสร้างข้อมูลผู้เข้าร่วมจำลอง ${count} คนหรือไม่?`, true);
+            if (!ok) return;
+            this._createNumberedParticipants(count);
+            this.saveData();
+            this.renderAdminList();
+            this.updateAllCounters();
+            this.toast(`สร้างข้อมูลจำลอง ${count} คน สำเร็จ`, 'success');
+        },
+        addSingleParticipant() {
+            if (this.state.participants.length >= 500) {
+                this.toast('รองรับผู้เข้าร่วมสูงสุด 500 คน', 'error');
+                return;
+            }
+            const noEl = document.getElementById('add-no');
+            const nameEl = document.getElementById('add-name');
+            const nickEl = document.getElementById('add-nick');
+            const grpEl = document.getElementById('add-group');
+            const number = noEl.value.trim() || String(this.state.participants.length + 1).padStart(3, '0');
+            this.state.participants.push({
+                id: `p_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+                number,
+                name: nameEl.value.trim(),
+                nickname: nickEl.value.trim(),
+                group: grpEl.value.trim(),
+                hasGiven: false,
+                hasReceived: false
+            });
+            noEl.value = ''; nameEl.value = ''; nickEl.value = ''; grpEl.value = '';
+            this.saveData();
+            this.renderAdminList();
+            this.updateAllCounters();
+            this.toast(`เพิ่ม ${number} สำเร็จ`, 'success');
+        },
+        addBulkParticipants() {
+            const txt = document.getElementById('bulk-names').value.trim();
+            if (!txt) return;
+            const lines = txt.split('\n').map(l => l.trim()).filter(Boolean);
+            let added = 0;
+            for (const line of lines) {
+                if (this.state.participants.length >= 500) break;
+                const num = String(this.state.participants.length + 1).padStart(3, '0');
+                this.state.participants.push({
+                    id: `p_${Date.now()}_${added}_${Math.random().toString(36).slice(2, 5)}`,
+                    number: num,
+                    name: line,
+                    nickname: '',
+                    group: '',
+                    hasGiven: false,
+                    hasReceived: false
+                });
+                added++;
+            }
+            document.getElementById('bulk-names').value = '';
+            this.saveData();
+            this.renderAdminList();
+            this.updateAllCounters();
+            this.toast(`นำเข้า ${added} รายชื่อสำเร็จ`, 'success');
+        },
+        deleteParticipant(id) {
+            const p = this.state.participants.find(x => x.id === id);
+            if (!p) return;
+            if (p.hasGiven || p.hasReceived) {
+                this.toast('ไม่สามารถลบผู้ที่มีผลการจับยืนยันแล้วได้', 'error');
+                return;
+            }
+            this.state.participants = this.state.participants.filter(x => x.id !== id);
+            if (this.state.currentPlayerId === id) this.state.currentPlayerId = null;
+            this.saveData();
+            this.renderAdminList();
+            this.updateAllCounters();
+        },
+        editParticipantName(id) {
+            const p = this.state.participants.find(x => x.id === id);
+            if (!p) return;
+            const td = document.getElementById(`name-cell-${id}`);
+            if (!td) return;
+            const safeVal = (p.name || '').replace(/"/g, '&quot;');
+            td.innerHTML = `<div class="flex gap-1">
+                <input id="edit-inp-${id}" type="text" value="${safeVal}" placeholder="กรอกชื่อ..." class="bg-[#061A16] border border-[#F0CB75] rounded px-2 py-0.5 text-xs text-white w-32 sm:w-44">
+                <button onclick="app.saveParticipantName('${id}')" class="btn-gold px-2 py-0.5 rounded text-xs">บันทึก</button>
+            </div>`;
+            const inp = document.getElementById(`edit-inp-${id}`);
+            if (inp) inp.focus();
+        },
+        saveParticipantName(id) {
+            const p = this.state.participants.find(x => x.id === id);
+            const inp = document.getElementById(`edit-inp-${id}`);
+            if (p && inp) {
+                p.name = inp.value.trim();
+                this.saveData();
+                this.renderAdminList();
+                this.updateAllCounters();
+            }
+        },
+        async resetActivityConfirm() {
+            const ok = await this.showModal('ยืนยันการเริ่มกิจกรรมใหม่', 'ต้องการล้างผลการจับทั้งหมดและเริ่มใหม่หรือไม่? รายชื่อ/หมายเลขจะยังคงอยู่ (สามารถสร้างใหม่ได้)', true);
+            if (!ok) return;
+            this.state.participants.forEach(p => { p.hasGiven = false; p.hasReceived = false; });
+            this.state.results = [];
+            this.state.undoStack = [];
+            this.state.currentPlayerId = null;
+            this.saveData();
+            this.renderAdminList();
+            this.updateAllCounters();
+            this.toast('รีเซ็ตกิจกรรมเรียบร้อยแล้ว', 'success');
+        },
+        renderAdminList() {
+            const body = document.getElementById('admin-table-body');
+            if (!body) return;
+            const q = (document.getElementById('admin-search')?.value || '').toLowerCase().trim();
+            const filtered = this.state.participants.filter(p =>
+                !q || p.number.toLowerCase().includes(q) || (p.name || '').toLowerCase().includes(q) || (p.nickname || '').toLowerCase().includes(q)
+            );
+            body.innerHTML = filtered.slice(0, 500).map(p => `
+                <tr class="hover:bg-white/5">
+                    <td class="p-2.5 font-mono text-[#F0CB75] font-semibold">${p.number}</td>
+                    <td class="p-2.5" id="name-cell-${p.id}">
+                        <span class="font-medium">${p.name || '<span class="text-gray-400">(ใช้หมายเลข)</span>'}</span>
+                        ${p.nickname ? `<span class="text-xs text-[#A8E4FF] ml-1">(${p.nickname})</span>` : ''}
+                        ${p.group ? `<span class="text-[11px] bg-white/10 px-1.5 py-0.5 rounded ml-1">${p.group}</span>` : ''}
+                    </td>
+                    <td class="p-2.5">
+                        ${p.hasGiven ? '<span class="text-emerald-300 text-xs">จับแล้ว</span>' : '<span class="text-gray-300 text-xs">รอจับ</span>'}
+                    </td>
+                    <td class="p-2.5 text-right whitespace-nowrap">
+                        <button onclick="app.editParticipantName('${p.id}')" class="text-[#A8E4FF] hover:text-white text-xs mr-2">แก้ไขชื่อ</button>
+                        <button onclick="app.deleteParticipant('${p.id}')" class="text-red-400 hover:text-red-300 text-xs">ลบ</button>
+                    </td>
+                </tr>
+            `).join('');
+            this.updateAllCounters();
+        },
+        importCSV(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                const lines = String(e.target.result || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+                let added = 0;
+                lines.forEach((line, idx) => {
+                    if (idx === 0 && (line.includes('หมายเลข') || line.toLowerCase().includes('number'))) return;
+                    if (this.state.participants.length >= 500) return;
+                    const cols = line.split(',').map(c => c.replace(/^"|"$/g, '').trim());
+                    this.state.participants.push({
+                        id: `p_${Date.now()}_${idx}`,
+                        number: cols[0] || String(this.state.participants.length + 1).padStart(3, '0'),
+                        name: cols[1] || '',
+                        nickname: cols[2] || '',
+                        group: cols[3] || '',
+                        hasGiven: false,
+                        hasReceived: false
+                    });
+                    added++;
+                });
+                this.saveData();
+                this.renderAdminList();
+                this.updateAllCounters();
+                this.toast(`นำเข้า CSV ${added} รายการสำเร็จ`, 'success');
+            };
+            reader.readAsText(file, 'utf-8');
+        },
+
+        // ---------------- FREE PLAYER SELECTION ----------------
+        openPlayerPicker() {
+            if (this.interactionState === 'VALIDATING' || this.interactionState === 'REVEAL') return;
+            document.getElementById('picker-search').value = '';
+            this.renderPlayerPicker();
+            const o = document.getElementById('player-picker-overlay');
+            o.classList.remove('hidden');
+            o.classList.add('flex');
+        },
+        closePlayerPicker() {
+            const o = document.getElementById('player-picker-overlay');
+            o.classList.add('hidden');
+            o.classList.remove('flex');
+        },
+        renderPlayerPicker() {
+            const q = (document.getElementById('picker-search')?.value || '').toLowerCase().trim();
+            const remain = this.state.participants.filter(p => !p.hasGiven);
+            document.getElementById('picker-remain-count').textContent = remain.length;
+            const list = remain.filter(p =>
+                !q || p.number.toLowerCase().includes(q) || (p.name || '').toLowerCase().includes(q) || (p.nickname || '').toLowerCase().includes(q) || (p.group || '').toLowerCase().includes(q)
+            );
+            document.getElementById('picker-list').innerHTML = list.map(p => `
+                <button onclick="app.selectPlayer('${p.id}')" class="glass-light p-2.5 rounded-xl text-left transition-all">
+                    <div class="text-xs font-mono text-[#F0CB75]">#${p.number}</div>
+                    <div class="text-sm font-semibold text-white truncate">${p.name || 'หมายเลข ' + p.number}</div>
+                    ${p.nickname || p.group ? `<div class="text-[11px] text-[#A8E4FF] truncate">${this.formatSubInfo(p)}</div>` : ''}
+                </button>
+            `).join('') || `<div class="col-span-full text-center text-gray-400 py-8">ไม่พบผู้ที่ยังไม่ได้จับ</div>`;
+        },
+        selectPlayer(id) {
+            const p = this.state.participants.find(x => x.id === id && !x.hasGiven);
+            if (!p) return;
+            this.state.currentPlayerId = id;
+            arEngine.cancelGrab();
+            this.closePlayerPicker();
+            this.updateAllCounters();
+            this.saveData();
+            this.toast(`เลือกผู้จับ: ${this.formatDisplayName(p)}`, 'info');
+        },
+        pickRandomPlayer() {
+            const remain = this.state.participants.filter(p => !p.hasGiven);
+            if (remain.length === 0) return;
+            const idx = this.secureRandomInt(remain.length);
+            this.selectPlayer(remain[idx].id);
+        },
+
+        // ---------------- SMART DRAW ENGINE (Zero Self-Draw / Deadlock Free) ----------------
+        secureRandomInt(max) {
+            if (max <= 1) return 0;
+            if (window.crypto && window.crypto.getRandomValues) {
+                const limit = Math.floor(0xFFFFFFFF / max) * max;
+                const arr = new Uint32Array(1);
+                let val;
+                do {
+                    window.crypto.getRandomValues(arr);
+                    val = arr[0];
+                } while (val >= limit);
+                return val % max;
+            }
+            return Math.floor(Math.random() * max);
+        },
+        attemptDraw(giftId) {
+            if (this.interactionState === 'VALIDATING' || this.interactionState === 'REVEAL' || this.paused) return;
+            const giver = this.state.participants.find(p => p.id === this.state.currentPlayerId && !p.hasGiven);
+            if (!giver) {
+                this.toast('กรุณาเลือกผู้จับก่อนเริ่ม', 'warn');
+                this.openPlayerPicker();
+                arEngine.cancelGrab();
+                return;
+            }
+            const remainingRecipients = this.state.participants.filter(p => !p.hasReceived);
+            const remainingGivers = this.state.participants.filter(p => !p.hasGiven);
+
+            if (remainingRecipients.length === 0) {
+                this.openScreen('finale');
+                return;
+            }
+
+            // Pick a valid recipient that prevents leaving the last player stuck with themselves
+            let validCandidates = remainingRecipients.filter(r => r.id !== giver.id);
+            if (remainingGivers.length === 2) {
+                const otherGiver = remainingGivers.find(g => g.id !== giver.id);
+                if (otherGiver) {
+                    const forced = validCandidates.filter(r => r.id === otherGiver.id);
+                    if (forced.length > 0) validCandidates = forced;
+                }
+            }
+
+            if (validCandidates.length === 0) {
+                this.triggerSelfDraw();
+                return;
+            }
+
+            this.interactionState = 'VALIDATING';
+            const chosen = validCandidates[this.secureRandomInt(validCandidates.length)];
+
+            // Save undo snapshot
+            this.state.undoStack.push({
+                giverId: giver.id,
+                recipientId: chosen.id,
+                giftId
+            });
+
+            // Commit result
+            giver.hasGiven = true;
+            chosen.hasReceived = true;
+            this.state.results.push({
+                id: `r_${Date.now()}`,
+                giverId: giver.id,
+                recipientId: chosen.id,
+                giftId,
+                timestamp: new Date().toLocaleTimeString('th-TH')
+            });
+            this.state.currentPlayerId = null;
+            arEngine.removeGift(giftId);
+            this.saveData();
+            this.updateAllCounters();
+            this.playReveal(giver, chosen);
+        },
+        triggerSelfDraw() {
+            audioSystem.play('selfdraw');
+            arEngine.cancelGrab();
+            const o = document.getElementById('self-draw-overlay');
+            o.classList.remove('hidden');
+            o.classList.add('flex');
+            setTimeout(() => {
+                o.classList.add('hidden');
+                o.classList.remove('flex');
+            }, 2200);
+        },
+        undoLastDraw() {
+            if (this.interactionState === 'VALIDATING' || this.interactionState === 'REVEAL') return;
+            const last = this.state.undoStack.pop();
+            if (!last) {
+                this.toast('ไม่มีรายการให้ย้อนกลับ', 'info');
+                return;
+            }
+            const giver = this.state.participants.find(p => p.id === last.giverId);
+            const recip = this.state.participants.find(p => p.id === last.recipientId);
+            if (giver) giver.hasGiven = false;
+            if (recip) recip.hasReceived = false;
+            this.state.results = this.state.results.filter(r => r.giverId !== last.giverId);
+            this.state.currentPlayerId = last.giverId;
+            arEngine.syncGiftsWithParticipants();
+            this.saveData();
+            this.updateAllCounters();
+            this.toast('ย้อนกลับรายการล่าสุดแล้ว', 'success');
+        },
+
+        // ---------------- CINEMATIC REVEAL ----------------
+        playReveal(giver, recipient) {
+            this.interactionState = 'REVEAL';
+            const overlay = document.getElementById('reveal-overlay');
+            const phaseLabel = document.getElementById('reveal-phase-label');
+            const emoji = document.getElementById('reveal-gift-emoji');
+            const box = document.getElementById('reveal-result-box');
+
+            box.classList.add('hidden');
+            emoji.classList.remove('hidden');
+            phaseLabel.textContent = 'กำลังรวมพลังงานของขวัญปีใหม่ 2027...';
+            overlay.classList.remove('hidden');
+            overlay.classList.add('flex');
+            audioSystem.play('charge');
+
+            const totalMs = (this.state.settings.revealSec || 5) * 1000;
+            const showAt = Math.min(2000, totalMs * 0.45);
+
+            setTimeout(() => {
+                audioSystem.play('reveal');
+                emoji.classList.add('hidden');
+                phaseLabel.textContent = '✨ ยินดีด้วย! สวัสดีปีใหม่ 2027 ✨';
+                document.getElementById('reveal-recipient-main').textContent = this.formatDisplayName(recipient);
+                document.getElementById('reveal-recipient-sub').textContent = this.formatSubInfo(recipient);
+                document.getElementById('reveal-giver-name').textContent = this.formatDisplayName(giver);
+                box.classList.remove('hidden');
+                arEngine.spawnConfetti(window.innerWidth / 2, window.innerHeight / 2, 100);
+                audioSystem.speak(`ยินดีด้วย คุณจับได้ ${this.formatDisplayName(recipient)}`);
+            }, showAt);
+        },
+        nextAfterReveal() {
+            const overlay = document.getElementById('reveal-overlay');
+            overlay.classList.add('hidden');
+            overlay.classList.remove('flex');
+            this.interactionState = 'IDLE';
+
+            const remain = this.state.participants.filter(p => !p.hasGiven);
+            if (remain.length === 0) {
+                this.openScreen('finale');
+                return;
+            }
+            if (this.state.settings.playerMode === 'sequential') {
+                this.selectPlayer(remain[0].id);
+            } else if (this.state.settings.playerMode === 'random') {
+                this.pickRandomPlayer();
+            } else {
+                this.updateAllCounters();
+            }
+        },
+
+        // ---------------- RESULTS & EXPORT ----------------
+        renderResults() {
+            const q = (document.getElementById('res-search')?.value || '').toLowerCase().trim();
+            const body = document.getElementById('res-table-body');
+            document.getElementById('res-count').textContent = this.state.results.length;
+            const rows = this.state.results.map((r, i) => {
+                const g = this.state.participants.find(p => p.id === r.giverId);
+                const rc = this.state.participants.find(p => p.id === r.recipientId);
+                return { i: i + 1, g: this.formatDisplayName(g), rc: this.formatDisplayName(rc), t: r.timestamp };
+            }).filter(row => !q || row.g.toLowerCase().includes(q) || row.rc.toLowerCase().includes(q));
+            body.innerHTML = rows.map(row => `
+                <tr class="hover:bg-white/5">
+                    <td class="p-3 text-gray-300">${row.i}</td>
+                    <td class="p-3 font-medium">${row.g}</td>
+                    <td class="p-3 font-bold text-[#F0CB75]">${row.rc}</td>
+                    <td class="p-3 text-xs text-gray-300">${row.t}</td>
+                </tr>
+            `).join('') || `<tr><td colspan="4" class="p-8 text-center text-gray-400">ยังไม่มีผลการจับฉลาก</td></tr>`;
+        },
+        exportCSV() {
+            let csv = '\uFEFFลำดับ,ผู้จับ,ผู้รับ,เวลา\n';
+            this.state.results.forEach((r, i) => {
+                const g = this.state.participants.find(p => p.id === r.giverId);
+                const rc = this.state.participants.find(p => p.id === r.recipientId);
+                csv += `${i + 1},"${this.formatDisplayName(g)}","${this.formatDisplayName(rc)}","${r.timestamp}"\n`;
+            });
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `AR_GIFT_PARTY_2027_RESULTS.csv`;
+            a.click();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            this.toast('ดาวน์โหลด CSV สำเร็จ', 'success');
+        },
+        backupJSON() {
+            const blob = new Blob([JSON.stringify(this.state, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `AR_GIFT_PARTY_2027_BACKUP.json`;
+            a.click();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            this.toast('สำรองข้อมูล JSON สำเร็จ', 'success');
+        },
+        restoreJSON(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                try {
+                    const parsed = JSON.parse(e.target.result);
+                    if (!parsed || !Array.isArray(parsed.participants)) throw new Error('Invalid');
+                    this.state = {
+                        ...this.state,
+                        ...parsed,
+                        settings: { ...this.state.settings, ...(parsed.settings || {}) }
+                    };
+                    this.saveData();
+                    this.syncSettingsUI();
+                    this.updateAllCounters();
+                    this.renderResults();
+                    this.toast('กู้คืนข้อมูล JSON สำเร็จ!', 'success');
+                } catch (err) {
+                    this.toast('ไฟล์ JSON ไม่ถูกต้อง', 'error');
+                }
+            };
+            reader.readAsText(file, 'utf-8');
+        },
+
+        // ---------------- AR ARENA START / EXIT ----------------
+        async startAR() {
+            if (this.state.participants.length < 2) {
+                this.toast('กรุณาเพิ่มผู้เข้าร่วมอย่างน้อย 2 คนก่อนเริ่มกิจกรรม', 'warn');
+                this.openScreen('admin');
+                return;
+            }
+            const remain = this.state.participants.filter(p => !p.hasGiven);
+            if (remain.length === 0) {
+                this.openScreen('finale');
+                return;
+            }
+            this.openScreen('ar');
+            if (!this.state.currentPlayerId) {
+                if (this.state.settings.playerMode === 'sequential') {
+                    this.selectPlayer(remain[0].id);
+                } else if (this.state.settings.playerMode === 'random') {
+                    this.pickRandomPlayer();
+                }
+            }
+            arEngine.init();
+            await cameraSystem.start('ar-video');
+            this.updateAllCounters();
+        },
+        exitAR() {
+            arEngine.stop();
+            cameraSystem.stop();
+            this.openScreen('home');
+        },
+
+        // ---------------- CALIBRATION LOOP ----------------
+        calibrationLoop() {
+            if (document.getElementById('screen-calibration').classList.contains('hidden')) return;
+            const v = document.getElementById('cal-video');
+            const c = document.getElementById('cal-canvas');
+            if (!v || !c) return;
+            const cw = c.clientWidth || 640;
+            const ch = c.clientHeight || 360;
+            if (c.width !== cw || c.height !== ch) {
+                c.width = cw;
+                c.height = ch;
+            }
+            const ctx = c.getContext('2d');
+            ctx.clearRect(0, 0, c.width, c.height);
+            cameraSystem.detect(v);
+            if (cameraSystem.hands.length > 0) {
+                document.getElementById('test-open').textContent = '✋ แบมือ: พบมือ ✓';
+                document.getElementById('test-open').classList.add('text-emerald-300');
+                if (cameraSystem.hands.length >= 2) {
+                    document.getElementById('test-two').textContent = '👐 สองมือ/แหวก: ผ่าน ✓';
+                    document.getElementById('test-two').classList.add('text-emerald-300');
+                }
+                cameraSystem.hands.forEach(h => {
+                    const x = h.x * c.width, y = h.y * c.height;
+                    if (h.isPinching) {
+                        document.getElementById('test-pinch').textContent = '🤏 จีบนิ้ว: ผ่าน ✓';
+                        document.getElementById('test-pinch').classList.add('text-emerald-300');
+                    }
+                    ctx.beginPath();
+                    ctx.arc(x, y, h.isPinching ? 16 : 24, 0, Math.PI * 2);
+                    ctx.strokeStyle = h.isPinching ? '#F0CB75' : '#A8E4FF';
+                    ctx.lineWidth = 4;
+                    ctx.stroke();
+                });
+            }
+        },
+
+        // ---------------- AMBIENT SNOW & GOLDEN NEW YEAR 2027 BOKEH ----------------
+        startAmbientHolidayCanvas() {
+            const c = document.getElementById('bg-canvas');
+            const ctx = c.getContext('2d');
+            const flakes = Array.from({ length: 48 }, () => ({
+                x: Math.random(),
+                y: Math.random(),
+                r: Math.random() * 2.6 + 0.9,
+                s: Math.random() * 0.00075 + 0.00028,
+                drift: Math.random() * Math.PI * 2,
+                kind: Math.random() < 0.28 ? 'gold' : 'snow'
+            }));
+            const bokeh = Array.from({ length: 14 }, () => ({
+                x: Math.random(),
+                y: Math.random(),
+                r: Math.random() * 18 + 8,
+                alpha: Math.random() * 0.12 + 0.04,
+                phase: Math.random() * Math.PI * 2,
+                col: Math.random() < 0.5 ? '240, 203, 117' : (Math.random() < 0.5 ? '214, 40, 57' : '74, 222, 128')
+            }));
+            const draw = () => {
+                const w = window.innerWidth;
+                const h = window.innerHeight;
+                if (c.width !== w || c.height !== h) { c.width = w; c.height = h; }
+                ctx.clearRect(0, 0, w, h);
+                const t = performance.now() * 0.001;
+
+                // Soft glowing holiday bokeh orbs
+                bokeh.forEach(b => {
+                    const pulse = 0.65 + 0.35 * Math.sin(t * 1.4 + b.phase);
+                    ctx.beginPath();
+                    ctx.arc(b.x * w, b.y * h, b.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(${b.col}, ${(b.alpha * pulse).toFixed(3)})`;
+                    ctx.fill();
+                });
+
+                // Falling snowflakes & golden sparkles
+                flakes.forEach(f => {
+                    f.y += f.s;
+                    f.x += Math.sin(t + f.drift) * 0.00018;
+                    if (f.y > 1.02) { f.y = -0.02; f.x = Math.random(); }
+                    if (f.x > 1.02) f.x = -0.02;
+                    if (f.x < -0.02) f.x = 1.02;
+                    ctx.beginPath();
+                    ctx.arc(f.x * w, f.y * h, f.r, 0, Math.PI * 2);
+                    if (f.kind === 'gold') {
+                        const glow = 0.45 + 0.45 * Math.sin(t * 4 + f.drift);
+                        ctx.fillStyle = `rgba(255, 232, 150, ${glow.toFixed(2)})`;
+                    } else {
+                        ctx.fillStyle = 'rgba(255, 255, 255, 0.5)';
+                    }
+                    ctx.fill();
+                });
+                requestAnimationFrame(draw);
+            };
+            draw();
+        },
+
+        // ---------------- GRAND FINALE 2027 FIREWORKS ----------------
+        launchFinale() {
+            document.getElementById('fin-total').textContent = this.state.participants.length;
+            document.getElementById('fin-done').textContent = this.state.results.length;
+            const c = document.getElementById('finale-canvas');
+            const ctx = c.getContext('2d');
+            let parts = [];
+            const loop = () => {
+                if (document.getElementById('screen-finale').classList.contains('hidden')) return;
+                const w = window.innerWidth;
+                const h = window.innerHeight;
+                if (c.width !== w || c.height !== h) { c.width = w; c.height = h; }
+                if (Math.random() < 0.1) {
+                    const fx = Math.random() * w;
+                    const fy = Math.random() * h * 0.62;
+                    const colors = ['#F0CB75', '#FFF0B3', '#D62839', '#4ADE80', '#A8E4FF', '#FFFFFF'];
+                    for (let i = 0; i < 36; i++) {
+                        const a = Math.random() * Math.PI * 2;
+                        const sp = Math.random() * 5.8 + 2;
+                        parts.push({ x: fx, y: fy, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, life: 1, col: colors[i % colors.length] });
+                    }
+                }
+                ctx.clearRect(0, 0, w, h);
+                parts = parts.filter(p => p.life > 0);
+                parts.forEach(p => {
+                    p.x += p.vx; p.y += p.vy; p.vy += 0.06; p.life -= 0.015;
+                    ctx.globalAlpha = Math.max(0, p.life);
+                    ctx.fillStyle = p.col;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, 3.2, 0, Math.PI * 2);
+                    ctx.fill();
+                });
+                ctx.globalAlpha = 1;
+                requestAnimationFrame(loop);
+            };
+            loop();
+        }
+    };
+
+    // =========================================================================
+    // AR CANVAS ENGINE (500 Gifts Physics, Adaptive Packing, Hand & Mouse/Touch)
+    // =========================================================================
+    const arEngine = {
+        canvas: null,
+        ctx: null,
+        raf: null,
+        gifts: [],       // { id, icon, x, y, vx, vy, r, homeX, homeY }
+        particles: [],
+        grabbedId: null,
+        hoveredId: null,
+        pointer: { x: -100, y: -100, down: false },
+        dropBox: { x: 0, y: 0, w: 240, h: 90 },
+
+        init() {
+            this.canvas = document.getElementById('ar-canvas');
+            this.ctx = this.canvas.getContext('2d');
+            this.resize();
+            this.syncGiftsWithParticipants();
+            this.bindEvents();
+            this.stop();
+            this.loop();
+        },
+        stop() {
+            if (this.raf) cancelAnimationFrame(this.raf);
+            this.raf = null;
+        },
+        resize() {
+            if (!this.canvas) return;
+            this.canvas.width = window.innerWidth;
+            this.canvas.height = window.innerHeight;
+            this.dropBox.w = Math.min(290, this.canvas.width * 0.62);
+            this.dropBox.h = 86;
+            this.dropBox.x = (this.canvas.width - this.dropBox.w) / 2;
+            this.dropBox.y = this.canvas.height - this.dropBox.h - 24;
+        },
+        syncGiftsWithParticipants() {
+            const count = app.state.participants.filter(p => !p.hasReceived).length;
+            const icons = GIFT_THEMES[app.state.settings.theme] || GIFT_THEMES.xmas2027;
+            this.gifts = [];
+            for (let i = 0; i < count; i++) {
+                this.gifts.push({
+                    id: `g_${i}_${Date.now()}`,
+                    icon: icons[i % icons.length],
+                    x: this.canvas.width / 2,
+                    y: this.canvas.height / 2,
+                    vx: 0, vy: 0, r: 22, homeX: 0, homeY: 0
+                });
+            }
+            this.layoutGifts();
+        },
+        removeGift(id) {
+            this.gifts = this.gifts.filter(g => g.id !== id);
+            this.grabbedId = null;
+            this.layoutGifts();
+        },
+        cancelGrab() {
+            this.grabbedId = null;
+        },
+        layoutGifts() {
+            const n = this.gifts.length;
+            if (n === 0 || !this.canvas) return;
+            const W = this.canvas.width;
+            const H = this.canvas.height;
+            const padTop = 88;
+            const padBottom = this.dropBox.h + 46;
+            const padX = 24;
+            const areaW = Math.max(200, W - padX * 2);
+            const areaH = Math.max(160, H - padTop - padBottom);
+
+            // Adaptive grid packing so ALL gifts (up to 500) fit on 1 screen simultaneously
+            const aspect = areaW / areaH;
+            let cols = Math.ceil(Math.sqrt(n * aspect));
+            let rows = Math.ceil(n / cols);
+            while (cols * rows < n) cols++;
+            const cellW = areaW / cols;
+            const cellH = areaH / rows;
+            const r = Math.max(11, Math.min(34, Math.min(cellW, cellH) * 0.42));
+
+            this.gifts.forEach((g, idx) => {
+                const col = idx % cols;
+                const row = Math.floor(idx / cols);
+                g.homeX = padX + col * cellW + cellW / 2;
+                g.homeY = padTop + row * cellH + cellH / 2;
+                g.r = r;
+                if (g.vx === 0 && g.vy === 0) {
+                    g.x = g.homeX;
+                    g.y = g.homeY;
+                }
+            });
+        },
+        spawnConfetti(x, y, count = 48) {
+            const cols = ['#F0CB75', '#FFF0B3', '#D62839', '#4ADE80', '#A8E4FF', '#FFFFFF'];
+            for (let i = 0; i < count; i++) {
+                const a = Math.random() * Math.PI * 2;
+                const sp = Math.random() * 7.5 + 2;
+                this.particles.push({
+                    x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 2.2, life: 1, col: cols[i % cols.length]
+                });
+            }
+        },
+        bindEvents() {
+            const getPos = (e) => {
+                const t = e.touches ? e.touches[0] : e;
+                return { x: t.clientX, y: t.clientY };
+            };
+            const onDown = (e) => {
+                if (app.paused || app.interactionState === 'REVEAL' || app.interactionState === 'VALIDATING') return;
+                const p = getPos(e);
+                this.pointer = { x: p.x, y: p.y, down: true };
+                this.tryGrab(p.x, p.y);
+            };
+            const onMove = (e) => {
+                const p = getPos(e);
+                this.pointer.x = p.x;
+                this.pointer.y = p.y;
+                if (!this.grabbedId) this.updateHover(p.x, p.y);
+            };
+            const onUp = () => {
+                this.pointer.down = false;
+                if (this.grabbedId) this.tryRelease();
+            };
+            this.canvas.onmousedown = onDown;
+            this.canvas.onmousemove = onMove;
+            window.onmouseup = onUp;
+            this.canvas.ontouchstart = (e) => { onDown(e); };
+            this.canvas.ontouchmove = (e) => { e.preventDefault(); onMove(e); };
+            window.ontouchend = onUp;
+        },
+        findNearestGift(x, y, maxDist = 48) {
+            let best = null, bestD = maxDist;
+            for (const g of this.gifts) {
+                const d = Math.hypot(g.x - x, g.y - y);
+                if (d < Math.max(g.r + 14, bestD) && d < bestD) {
+                    bestD = d;
+                    best = g;
+                }
+            }
+            return best;
+        },
+        updateHover(x, y) {
+            const g = this.findNearestGift(x, y, 42);
+            const nextId = g ? g.id : null;
+            if (nextId && nextId !== this.hoveredId) audioSystem.play('hover');
+            this.hoveredId = nextId;
+        },
+        tryGrab(x, y) {
+            if (!app.state.currentPlayerId) {
+                app.toast('กรุณาเลือกผู้จับก่อนเริ่ม', 'warn');
+                app.openPlayerPicker();
+                return;
+            }
+            const g = this.findNearestGift(x, y, 52);
+            if (g) {
+                this.grabbedId = g.id;
+                audioSystem.play('grab');
+            }
+        },
+        tryRelease() {
+            const g = this.gifts.find(x => x.id === this.grabbedId);
+            if (g && this.isInsideDropBox(g.x, g.y)) {
+                audioSystem.play('drop');
+                app.attemptDraw(g.id);
+            } else {
+                this.grabbedId = null;
+            }
+        },
+        isInsideDropBox(x, y) {
+            const b = this.dropBox;
+            return x >= b.x - 16 && x <= b.x + b.w + 16 && y >= b.y - 20 && y <= b.y + b.h + 16;
+        },
+        drawRoundRect(ctx, x, y, w, h, r) {
+            if (ctx.roundRect) {
+                ctx.beginPath();
+                ctx.roundRect(x, y, w, h, r);
+            } else {
+                ctx.beginPath();
+                ctx.moveTo(x + r, y);
+                ctx.lineTo(x + w - r, y);
+                ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+                ctx.lineTo(x + w, y + h - r);
+                ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+                ctx.lineTo(x + r, y + h);
+                ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+                ctx.lineTo(x, y + r);
+                ctx.quadraticCurveTo(x, y, x + r, y);
+                ctx.closePath();
+            }
+        },
+        loop() {
+            const ctx = this.ctx;
+            const W = this.canvas.width, H = this.canvas.height;
+            ctx.clearRect(0, 0, W, H);
+
+            // Detect real AI hand if camera active
+            const videoEl = document.getElementById('ar-video');
+            cameraSystem.detect(videoEl);
+            const primaryHand = cameraSystem.hands[0];
+            let cursorX = this.pointer.x, cursorY = this.pointer.y;
+
+            if (primaryHand) {
+                cursorX = primaryHand.x * W;
+                cursorY = primaryHand.y * H;
+                if (primaryHand.isPinching && !this.grabbedId && !app.paused) {
+                    this.tryGrab(cursorX, cursorY);
+                } else if (!primaryHand.isPinching && this.grabbedId) {
+                    this.tryRelease();
+                } else if (!this.grabbedId) {
+                    this.updateHover(cursorX, cursorY);
+                }
+            }
+
+            // Two-hand spread physics
+            if (cameraSystem.hands.length >= 2) {
+                const h1 = cameraSystem.hands[0], h2 = cameraSystem.hands[1];
+                const midX = ((h1.x + h2.x) / 2) * W;
+                const midY = ((h1.y + h2.y) / 2) * H;
+                for (const g of this.gifts) {
+                    const dx = g.x - midX, dy = g.y - midY;
+                    const dist = Math.hypot(dx, dy);
+                    if (dist < 140 && dist > 1) {
+                        g.vx += (dx / dist) * 1.4;
+                        g.vy += (dy / dist) * 1.4;
+                    }
+                }
+            }
+
+            // Draw Festive Christmas & New Year 2027 Confirm Drop Box
+            const grabbed = this.gifts.find(g => g.id === this.grabbedId);
+            const overBox = grabbed && this.isInsideDropBox(grabbed.x, grabbed.y);
+            const b = this.dropBox;
+            ctx.save();
+            ctx.shadowColor = overBox ? 'rgba(255, 240, 179, 0.9)' : 'rgba(214, 40, 57, 0.45)';
+            ctx.shadowBlur = overBox ? 28 : 16;
+            ctx.fillStyle = overBox ? 'rgba(158, 27, 50, 0.78)' : 'rgba(6, 26, 22, 0.8)';
+            ctx.strokeStyle = overBox ? '#FFF5CC' : '#F0CB75';
+            ctx.lineWidth = overBox ? 4 : 2.5;
+            this.drawRoundRect(ctx, b.x, b.y, b.w, b.h, 22);
+            ctx.fill();
+            ctx.stroke();
+            ctx.shadowBlur = 0;
+
+            ctx.fillStyle = overBox ? '#FFF5CC' : '#FFFFFF';
+            ctx.font = 'bold 14px Kanit, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(
+                overBox ? '✨ ปล่อยนิ้วเพื่อเปิดของขวัญ 2027 ✨' : '🎁 หยิบของขวัญมาวางที่นี่ (2027)',
+                b.x + b.w / 2,
+                b.y + b.h / 2
+            );
+            ctx.restore();
+
+            // Update & Render ALL Gifts (Max 500)
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            const t = performance.now() * 0.002;
+            for (let i = 0; i < this.gifts.length; i++) {
+                const g = this.gifts[i];
+                if (g.id === this.grabbedId) {
+                    g.x += (cursorX - g.x) * 0.38;
+                    g.y += (cursorY - g.y) * 0.38;
+                    // Festive Gold & Crimson energy halo
+                    ctx.beginPath();
+                    ctx.arc(g.x, g.y, g.r + 14, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(240, 203, 117, 0.2)';
+                    ctx.fill();
+                    ctx.strokeStyle = '#FFF0B3';
+                    ctx.lineWidth = 3;
+                    ctx.stroke();
+                } else {
+                    const fx = g.homeX + Math.sin(t + i * 0.7) * 2.5;
+                    const fy = g.homeY + Math.cos(t + i * 0.5) * 2.5;
+                    g.vx += (fx - g.x) * 0.04;
+                    g.vy += (fy - g.y) * 0.04;
+                    g.vx *= 0.82;
+                    g.vy *= 0.82;
+                    g.x += g.vx;
+                    g.y += g.vy;
+                }
+
+                const isHover = g.id === this.hoveredId;
+                const isGrab = g.id === this.grabbedId;
+                const drawSize = Math.round(g.r * (isGrab ? 2.4 : isHover ? 2.15 : 1.75));
+                if (isHover && !isGrab) {
+                    ctx.beginPath();
+                    ctx.arc(g.x, g.y, g.r + 9, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(240, 203, 117, 0.28)';
+                    ctx.fill();
+                }
+                ctx.font = `${drawSize}px sans-serif`;
+                ctx.fillText(g.icon, g.x, g.y);
+            }
+
+            // Draw AI Hand Cursor
+            if (primaryHand) {
+                ctx.beginPath();
+                ctx.arc(cursorX, cursorY, primaryHand.isPinching ? 14 : 22, 0, Math.PI * 2);
+                ctx.strokeStyle = primaryHand.isPinching ? '#F0CB75' : '#A8E4FF';
+                ctx.lineWidth = 3.5;
+                ctx.stroke();
+            }
+
+            // Confetti particles
+            this.particles = this.particles.filter(p => p.life > 0);
+            for (const p of this.particles) {
+                p.x += p.vx; p.y += p.vy; p.vy += 0.14; p.life -= 0.015;
+                ctx.globalAlpha = Math.max(0, p.life);
+                ctx.fillStyle = p.col;
+                ctx.fillRect(p.x, p.y, 5, 5);
+            }
+            ctx.globalAlpha = 1;
+
+            this.raf = requestAnimationFrame(() => this.loop());
+        }
+    };
+
+    window.addEventListener('load', () => app.init());
+    </script>
+</body>
+</html>
